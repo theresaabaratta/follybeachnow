@@ -9,7 +9,8 @@
 
   <!-- Open Graph -->
   <meta property="og:type" content="website">
-  <meta property="og:title" content="Folly Beach, SC | Guide to Charleston's Beach Town">
+  <meta property="og:title" content="Folly Beach, SC | Guide to Charleston's Beach Town | Folly Beach Now">
+  <meta property="og:site_name" content="Folly Beach Now">
   <meta property="og:description" content="Things to do, events, dining, surf and beach info for Folly Beach, South Carolina.">
   <meta property="og:url" content="https://follybeachnow.com/">
   <meta property="og:image" content="https://follybeachnow.com/images/og-folly-beach-now.png">
@@ -234,7 +235,7 @@
     .condition-item { padding: 1.6rem 1rem; border-right: 1px solid rgba(255,255,255,.08); }
     .condition-item:last-child { border-right: 0; }
     .condition-item i { font-size: 1.8rem; color: var(--lime); }
-    .condition-item h4 {
+    .condition-item .condition-label {
       font-size: .78rem; letter-spacing: .18em; text-transform: uppercase;
       margin: .6rem 0 .25rem; color: #9cc7e4; font-weight: 600;
     }
@@ -369,26 +370,9 @@
     .surf-widget .big { font-size: 2.2rem; font-weight: 300; line-height: 1; }
     .surf-widget small { color: #a9d3ee; letter-spacing: .12em; text-transform: uppercase; }
 
-    /* Mini calendar */
-    .mini-cal { background: #eaf8fb; border: 1px solid #cfeaf1; }
-    .mini-cal .cal-head {
-      display: flex; align-items: center; justify-content: space-between;
-      padding: .8rem 1rem;
-      color: var(--navy);
-      font-size: 1.15rem;
-    }
-    .mini-cal .cal-head button {
-      background: none; border: 0; color: var(--ocean); font-size: 1.1rem;
-    }
-    .mini-cal table { width: 100%; text-align: center; table-layout: fixed; }
-    .mini-cal th { font-weight: 500; font-size: .78rem; color: var(--muted); padding: .4rem 0; }
-    .mini-cal td { padding: .45rem 0; font-size: .88rem; border-top: 1px solid #d6eef4; }
-    .mini-cal td.today { background: var(--ocean); color: #fff; font-weight: 700; }
-    .mini-cal td.has-event { position: relative; font-weight: 700; color: var(--navy); }
-    .mini-cal td.has-event::after {
-      content: ""; position: absolute; left: 50%; bottom: 4px; transform: translateX(-50%);
-      width: 5px; height: 5px; border-radius: 50%; background: var(--lime-dark);
-    }
+    /* Coming up list */
+    .coming-up li { padding: .55rem 0; border-bottom: 1px solid var(--line); font-size: .93rem; }
+    .coming-up li strong { display: inline-block; min-width: 64px; color: var(--ocean); }
 
     /* ---------- Newsletter ---------- */
     .newsletter {
@@ -433,6 +417,7 @@
     .guide-copy { font-size: 1.04rem; line-height: 1.85; }
     .guide-copy h2 { font-weight: 300; color: var(--navy); font-size: clamp(1.6rem, 3vw, 2.1rem); margin: 2.4rem 0 1rem; }
     .guide-copy h2:first-child { margin-top: 0; }
+    .guide-copy h2 { scroll-margin-top: 90px; }
     .guide-copy a { text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 3px; }
 
     /* ---------- Things-to-do cards ---------- */
@@ -483,7 +468,7 @@
           "postalCode": "29439",
           "addressCountry": "US"
         },
-        "containedInPlace": { "@type": "City", "name": "Charleston, South Carolina" },
+        "containedInPlace": { "@type": "AdministrativeArea", "name": "Charleston County, South Carolina" },
         "sameAs": ["https://en.wikipedia.org/wiki/Folly_Beach,_South_Carolina"]
       },
       {
@@ -502,7 +487,7 @@
 </head>
 <body>
 
-<div class="page-shell">
+<div class="page-shell" id="top">
 
   <!-- ===== TOP BAR ===== -->
   <div class="top-bar py-2 d-none d-md-block">
@@ -581,22 +566,22 @@
         <div class="row text-center g-0">
           <div class="col-6 col-lg-3 condition-item">
             <i class="bi bi-sun"></i>
-            <h4>Weather</h4>
-            <p id="wx-now">Check today's forecast</p>
+            <span class="condition-label d-block">Weather</span>
+            <p><a href="https://forecast.weather.gov/MapClick.php?lat=32.655&amp;lon=-79.94" target="_blank" rel="noopener" class="text-white">Today's island forecast</a></p>
           </div>
           <div class="col-6 col-lg-3 condition-item">
             <i class="bi bi-water"></i>
-            <h4>Surf Report</h4>
+            <span class="condition-label d-block">Surf Cams</span>
             <p><a href="blog/folly-beach-surf-cam.html" class="text-white">Live cams: Washout &amp; Pier</a></p>
           </div>
           <div class="col-6 col-lg-3 condition-item">
             <i class="bi bi-flag"></i>
-            <h4>Beach Rules</h4>
-            <p><a href="about.html#beach-rules" class="text-white">Dogs, parking &amp; more</a></p>
+            <span class="condition-label d-block">Beach Rules</span>
+            <p><a href="#beach-rules" class="text-white">Dogs, parking &amp; more</a></p>
           </div>
           <div class="col-6 col-lg-3 condition-item">
             <i class="bi bi-calendar-event"></i>
-            <h4>This Week</h4>
+            <span class="condition-label d-block">This Week</span>
             <p><a href="events.html" class="text-white">Live music &amp; events</a></p>
           </div>
         </div>
@@ -630,7 +615,7 @@
             </a>
           </div>
           <div class="col-sm-6 col-lg-3">
-            <a href="about.html#beach-info" class="tile tile-beach">
+            <a href="#beach-rules" class="tile tile-beach">
               <div class="tile-body">
                 <i class="bi bi-umbrella"></i>
                 <h3>Beach Info</h3>
@@ -652,7 +637,7 @@
     </section>
 
     <!-- ===== INTRO / ABOUT FOLLY ===== -->
-    <section class="section pt-0" id="things-to-do">
+    <section class="section pt-0">
       <div class="container">
         <div class="row align-items-center g-5">
           <div class="col-lg-6">
@@ -673,7 +658,7 @@
               <li><i class="bi bi-check-circle-fill"></i> Kayak or paddleboard the Folly River marsh</li>
               <li><i class="bi bi-check-circle-fill"></i> Shop and grab a bite along <a href="dining.html">Center Street</a></li>
             </ul>
-            <a href="about.html" class="btn btn-ocean">More About Folly Beach</a>
+            <a href="#about-folly" class="btn btn-ocean">More About the Island</a>
           </div>
         </div>
       </div>
@@ -681,7 +666,7 @@
 
 
     <!-- ===== THINGS TO DO ===== -->
-    <section class="section bg-sand">
+    <section class="section bg-sand" id="things-to-do">
       <div class="container">
         <div class="text-center mb-5">
           <p class="eyebrow">Island Guides</p>
@@ -734,10 +719,14 @@
         <div class="row justify-content-center">
           <div class="col-lg-9 guide-copy">
             <p class="eyebrow">The Folly Beach Guide</p>
+            <h2 id="about-folly">Folly Island and the Town at a Glance</h2>
+            <p>Folly Beach is its own small city, separate from the City of Charleston but part of Charleston County and the wider Charleston area. The town takes up nearly all of Folly Island, a six-mile strip of sand with the Atlantic on one side and the Folly River and its salt marsh on the other. <a href="https://ccprc.com/3149/Lighthouse-Inlet-Heritage-Preserve" target="_blank" rel="noopener">Lighthouse Inlet</a> marks the east end, across the water from the Morris Island Lighthouse, while <a href="https://ccprc.com/1414" target="_blank" rel="noopener">Folly Beach County Park</a> holds the west end near the Stono River inlet. Center Street is downtown, with the pier, the oceanfront hotel and most of the bars and restaurants a few blocks from where Folly Road meets the ocean.</p>
+            <p>The island has more history than its flip-flop reputation suggests. Union troops camped here during the Civil War ahead of the assault on Morris Island, and George Gershwin spent the summer of 1934 in a Folly cottage working on <em>Porgy and Bess</em>. For ordinances, parking changes and official notices, the <a href="https://cityoffollybeach.com/" target="_blank" rel="noopener">City of Folly Beach</a> is the source of record.</p>
+
             <h2>Getting to Folly Beach from Charleston</h2>
             <p>Folly Road (SC-171) runs straight from James Island onto the island and ends at Center Street, about 20 minutes from downtown Charleston without traffic. On summer weekends that drive can easily double, so arriving before 10 a.m. makes the whole day easier. Along the way, <a href="https://www.bowensislandrestaurant.com/" target="_blank" rel="noopener">Bowens Island Restaurant</a> has served roasted oysters on the marsh since 1946 and makes a classic last stop on the way home.</p>
 
-            <h2>Parking and Beach Rules on Folly Island</h2>
+            <h2 id="beach-rules">Parking and Beach Rules on the Island</h2>
             <p>Street parking is allowed across much of the island as long as all four tires are off the pavement. Paid lots sit around Center Street, at the pier and at <a href="https://ccprc.com/1414" target="_blank" rel="noopener">Folly Beach County Park</a> on the west end, which also has restrooms and seasonal lifeguards. The <a href="https://cityoffollybeach.com/beach-rules" target="_blank" rel="noopener">City of Folly Beach</a> bans alcohol, glass and smoking on the beach, keeps dogs off the sand from 10 a.m. to 6 p.m. between May and September, and asks everyone to keep lights off the beach during loggerhead nesting season from May through October. Our <a href="blog/folly-beach-vacation.html">Folly Beach vacation planner</a> covers the rest, including golf cart rules.</p>
 
             <h2>Surfing Folly Beach, South Carolina</h2>
@@ -865,18 +854,22 @@
     <!-- ===== REAL ESTATE / VACATION RENTALS ===== -->
     <section class="section bg-sand">
       <div class="container">
+        <div class="text-center mb-5">
+          <p class="eyebrow">Homes &amp; Rentals</p>
+          <h2 class="section-title">Living on Folly Island</h2>
+        </div>
         <div class="row g-5">
           <div class="col-md-6 feature-card">
-            <h3>Folly Beach <span>Latest</span> Real Estate</h3>
+            <h3>Homes <span>for Sale</span></h3>
             <div class="feature-img feature-realestate" role="img" aria-label="Folly Beach home with boardwalk to the beach"></div>
             <p class="text-muted">Search the latest Folly Beach homes, condos and oceanfront property.</p>
-            <a href="https://www.zillow.com/folly-beach-sc/" target="_blank" rel="noopener" class="btn btn-ocean">Search Homes</a>
+            <a href="https://www.zillow.com/folly-beach-sc/" target="_blank" rel="noopener" class="btn btn-ocean">Folly Homes on Zillow</a>
           </div>
           <div class="col-md-6 feature-card">
-            <h3>Folly Beach <span>Vacation</span> Rentals</h3>
+            <h3>Vacation <span>Rentals</span></h3>
             <div class="feature-img feature-rentals" role="img" aria-label="Colorful Folly Beach vacation rental house"></div>
             <p class="text-muted">Find beach houses and cottages for your next Folly Beach getaway.</p>
-            <a href="blog/folly-beach-vacation.html" class="btn btn-ocean">Where to Stay</a>
+            <a href="blog/folly-beach-vacation.html" class="btn btn-ocean">Rental Tips &amp; Neighborhoods</a>
           </div>
         </div>
       </div>
@@ -891,7 +884,7 @@
             <h2 class="section-title mb-4">From the Folly Beach Now Blog</h2>
 
             <article class="post-item d-flex gap-3">
-              <a href="blog/folly-beach-bachelorette-party.html" class="post-thumb" style="background-image:url('images/folly-beach-bachelorette-party-hero.png')" aria-label="Folly Beach Bachelorette Party Guide"></a>
+              <div class="post-thumb" style="background-image:url('images/folly-beach-bachelorette-party-hero.png')" aria-hidden="true"></div>
               <div>
                 <h3><a href="blog/folly-beach-bachelorette-party.html">Folly Beach Bachelorette Party Guide</a></h3>
                 <p class="post-meta mb-1">Bachelorette</p>
@@ -900,7 +893,7 @@
             </article>
 
             <article class="post-item d-flex gap-3">
-              <a href="blog/folly-beach-girls-weekend.html" class="post-thumb" style="background-image:url('images/folly-beach-girls-weekend-hero.png')" aria-label="A Girls' Weekend on Folly Beach"></a>
+              <div class="post-thumb" style="background-image:url('images/folly-beach-girls-weekend-hero.png')" aria-hidden="true"></div>
               <div>
                 <h3><a href="blog/folly-beach-girls-weekend.html">A Girls' Weekend on Folly Beach</a></h3>
                 <p class="post-meta mb-1">Getaways</p>
@@ -909,7 +902,7 @@
             </article>
 
             <article class="post-item d-flex gap-3">
-              <a href="blog/the-washout-folly-beach.html" class="post-thumb" style="background-image:url('images/girls-weekend-surf-lesson.png')" aria-label="The Washout: Folly's Famous Surf Break"></a>
+              <div class="post-thumb" style="background-image:url('images/girls-weekend-surf-lesson.png')" aria-hidden="true"></div>
               <div>
                 <h3><a href="blog/the-washout-folly-beach.html">The Washout: Folly's Famous Surf Break</a></h3>
                 <p class="post-meta mb-1">Surfing</p>
@@ -918,7 +911,7 @@
             </article>
 
             <article class="post-item d-flex gap-3">
-              <a href="blog/folly-beach-surf-cam.html" class="post-thumb" style="background-image:url('images/folly-pier.png')" aria-label="Folly Beach Surf Cams"></a>
+              <div class="post-thumb" style="background-image:url('images/folly-pier.png')" aria-hidden="true"></div>
               <div>
                 <h3><a href="blog/folly-beach-surf-cam.html">Folly Beach Surf Cams</a></h3>
                 <p class="post-meta mb-1">Surfing</p>
@@ -927,7 +920,7 @@
             </article>
 
             <article class="post-item d-flex gap-3">
-              <a href="blog/camping-near-folly-beach.html" class="post-thumb" style="background-image:url('images/folly-sunset.png')" aria-label="Camping Near Folly Beach"></a>
+              <div class="post-thumb" style="background-image:url('images/folly-sunset.png')" aria-hidden="true"></div>
               <div>
                 <h3><a href="blog/camping-near-folly-beach.html">Camping Near Folly Beach</a></h3>
                 <p class="post-meta mb-1">Outdoors</p>
@@ -936,7 +929,7 @@
             </article>
 
             <article class="post-item d-flex gap-3">
-              <a href="blog/folly-beach-vacation.html" class="post-thumb" style="background-image:url('images/folly-vacation-rental.png')" aria-label="Planning a Folly Beach Vacation"></a>
+              <div class="post-thumb" style="background-image:url('images/folly-vacation-rental.png')" aria-hidden="true"></div>
               <div>
                 <h3><a href="blog/folly-beach-vacation.html">Planning a Folly Beach Vacation</a></h3>
                 <p class="post-meta mb-1">Plan a Trip</p>
@@ -944,13 +937,12 @@
               </div>
             </article>
 
-            <a href="blog/folly-beach-vacation.html" class="btn btn-ocean mt-4">Start Planning Your Trip</a>
           </div>
 
           <!-- Sidebar -->
           <aside class="col-lg-4">
             <div class="widget" id="surf">
-              <h3 class="widget-title">Surf Report</h3>
+              <h3 class="widget-title">Surf Check</h3>
               <div class="surf-widget">
                 <small>Folly Beach Pier</small>
                 <div class="d-flex align-items-end gap-2 my-2">
@@ -963,33 +955,14 @@
             </div>
 
             <div class="widget">
-              <h3 class="widget-title">Events Calendar</h3>
-              <div class="mini-cal">
-                <div class="cal-head">
-                  <button type="button" id="calPrev" aria-label="Previous month"><i class="bi bi-chevron-left"></i></button>
-                  <span id="calTitle">Month</span>
-                  <button type="button" id="calNext" aria-label="Next month"><i class="bi bi-chevron-right"></i></button>
-                </div>
-                <table>
-                  <thead><tr><th>Mon</th><th>Tue</th><th>Wed</th><th>Thu</th><th>Fri</th><th>Sat</th><th>Sun</th></tr></thead>
-                  <tbody id="calBody"></tbody>
-                </table>
-              </div>
-            </div>
-
-            <div class="widget">
-              <h3 class="widget-title">Explore Folly</h3>
-              <div class="tag-cloud">
-                <a href="events.html">Events</a>
-                <a href="dining.html">Dining</a>
-                <a href="blog/the-washout-folly-beach.html">The Washout</a>
-                <a href="blog/folly-beach-surf-cam.html">Surf Cams</a>
-                <a href="blog/camping-near-folly-beach.html">Camping</a>
-                <a href="blog/folly-beach-vacation.html">Vacation Rentals</a>
-                <a href="blog/folly-beach-bachelorette-party.html">Bachelorette</a>
-                <a href="blog/folly-beach-girls-weekend.html">Girls Weekend</a>
-                <a href="about.html#beach-rules">Beach Rules</a>
-              </div>
+              <h3 class="widget-title">Coming Up on Folly</h3>
+              <ul class="list-unstyled coming-up mb-3">
+                <li><strong>Jan 1</strong> New Year's Day Plunge into the Atlantic</li>
+                <li><strong>April</strong> Sea &amp; Sand Festival on Center Street</li>
+                <li><strong>July 4</strong> Independence Day on the island</li>
+                <li><strong>Dec</strong> Christmas Parade down Center Street</li>
+              </ul>
+              <a href="events.html">Full events calendar <i class="bi bi-arrow-right"></i></a>
             </div>
           </aside>
         </div>
@@ -1031,6 +1004,7 @@
             <li><a href="/">Home</a></li>
             <li><a href="events.html">Events</a></li>
             <li><a href="dining.html">Dining</a></li>
+            <li><a href="#beach-rules">Beach Rules &amp; Parking</a></li>
             <li><a href="about.html">About</a></li>
             <li><a href="contact.html">Contact</a></li>
           </ul>
@@ -1064,7 +1038,7 @@
 
 </div><!-- /page-shell -->
 
-<a href="#" class="back-to-top" id="backToTop" aria-label="Back to top"><i class="bi bi-arrow-up"></i></a>
+<a href="#top" class="back-to-top" id="backToTop" aria-label="Back to top"><i class="bi bi-arrow-up"></i></a>
 
 <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
 <script>
@@ -1077,40 +1051,6 @@
     btt.style.display = window.scrollY > 600 ? 'flex' : 'none';
   });
 
-  // Mini events calendar (Mon-first). Add event dates as 'YYYY-MM-DD'.
-  const eventDates = [
-    // '2026-10-31',
-    // '2026-12-05'
-  ];
-  const monthNames = ['January','February','March','April','May','June','July','August','September','October','November','December'];
-  let calView = new Date();
-  calView.setDate(1);
-
-  function pad(n) { return n < 10 ? '0' + n : n; }
-
-  function renderCal() {
-    const y = calView.getFullYear(), m = calView.getMonth();
-    document.getElementById('calTitle').textContent = monthNames[m] + ' ' + y;
-    const firstDay = (new Date(y, m, 1).getDay() + 6) % 7; // Monday = 0
-    const daysInMonth = new Date(y, m + 1, 0).getDate();
-    const today = new Date();
-    let html = '<tr>', cell = 0;
-    for (let i = 0; i < firstDay; i++, cell++) html += '<td></td>';
-    for (let d = 1; d <= daysInMonth; d++, cell++) {
-      if (cell > 0 && cell % 7 === 0) html += '</tr><tr>';
-      const key = y + '-' + pad(m + 1) + '-' + pad(d);
-      const cls = [];
-      if (y === today.getFullYear() && m === today.getMonth() && d === today.getDate()) cls.push('today');
-      if (eventDates.includes(key)) cls.push('has-event');
-      html += '<td class="' + cls.join(' ') + '">' + d + '</td>';
-    }
-    while (cell % 7 !== 0) { html += '<td></td>'; cell++; }
-    html += '</tr>';
-    document.getElementById('calBody').innerHTML = html;
-  }
-  document.getElementById('calPrev').addEventListener('click', () => { calView.setMonth(calView.getMonth() - 1); renderCal(); });
-  document.getElementById('calNext').addEventListener('click', () => { calView.setMonth(calView.getMonth() + 1); renderCal(); });
-  renderCal();
 </script>
 </body>
 </html>

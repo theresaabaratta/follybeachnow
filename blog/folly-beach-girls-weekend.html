@@ -3,15 +3,16 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Folly Beach Girls Weekend | Girls Trip Ideas &amp; Itinerary | Folly Beach Now</title>
-  <meta name="description" content="Plan a relaxed Folly Beach girls weekend: sunset cruises, paddleboarding, shopping, where to eat, brunch with friends and cozy places to stay on a girls trip to Folly Beach, SC.">
-  <link rel="canonical" href="https://www.follybeachnow.com/blog/folly-beach-girls-weekend.html">
+  <title>Folly Beach Girls Weekend | A Relaxed 3-Day Girls Trip Itinerary</title>
+  <meta name="description" content="A laid-back Folly Beach girls trip, planned day by day: oysters on the drive in, a paddle on the Folly River, a women's surf class, Center Street shopping, a long pasta dinner and the Angel Oak on the way home.">
+  <link rel="canonical" href="https://follybeachnow.com/blog/folly-beach-girls-weekend.html">
 
   <meta property="og:type" content="article">
-  <meta property="og:title" content="Folly Beach Girls Weekend | Folly Beach Now">
-  <meta property="og:description" content="Sunset cruises, paddleboarding, good food and cozy cottages for a girls trip to Folly Beach.">
-  <meta property="og:url" content="https://www.follybeachnow.com/blog/folly-beach-girls-weekend.html">
-  <meta property="og:image" content="https://www.follybeachnow.com/images/folly-beach-girls-weekend-hero.png">
+  <meta property="og:site_name" content="Folly Beach Now">
+  <meta property="og:title" content="Folly Beach Girls Weekend: A Relaxed 3-Day Itinerary">
+  <meta property="og:description" content="Friday to Sunday on Folly Beach with your friends: paddling, surfing, shopping, long dinners and slow mornings.">
+  <meta property="og:url" content="https://follybeachnow.com/blog/folly-beach-girls-weekend.html">
+  <meta property="og:image" content="https://follybeachnow.com/images/folly-beach-girls-weekend-hero.png">
 
   <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
   <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
@@ -38,73 +39,36 @@
     .main-nav { background: var(--ocean); }
     .main-nav .nav-link { color: #fff !important; text-transform: uppercase; letter-spacing: .14em; font-size: .88rem; font-weight: 500; padding: 1.35rem 1.25rem !important; border-bottom: 4px solid transparent; }
     .main-nav .nav-link:hover, .main-nav .nav-link.active { background: var(--ocean-dark); border-bottom-color: var(--lime); }
-    .nav-social a { display: inline-flex; align-items: center; justify-content: center; width: 52px; height: 68px; background: var(--navy); color: #fff; border-left: 1px solid rgba(255,255,255,.08); font-size: 1.1rem; }
-    .nav-social a:hover { background: var(--navy-deep); color: var(--lime); }
     .navbar-toggler { border-color: rgba(255,255,255,.6); }
     .navbar-toggler-icon { filter: invert(1); }
 
-    /* Hero */
-    .page-hero {
-      position: relative; min-height: 440px; display: flex; align-items: flex-end; color: #fff;
-      background:
-        linear-gradient(180deg, rgba(23,59,92,.15) 0%, rgba(23,59,92,.85) 100%),
-        url('../images/folly-beach-girls-weekend-hero.png') center/cover no-repeat,
-        linear-gradient(135deg, #f7b267 0%, #6fd0e6 55%, #1f4e79 100%);
-    }
-    .page-hero h1 { font-weight: 300; font-size: clamp(2.2rem, 5vw, 3.6rem); letter-spacing: .02em; }
-    .page-hero h1 strong { font-weight: 700; color: var(--coral); }
-    .page-hero .lead { max-width: 680px; }
-    .breadcrumb { --bs-breadcrumb-divider-color: rgba(255,255,255,.6); }
-    .breadcrumb a { color: rgba(255,255,255,.8); }
-    .breadcrumb .active { color: #fff; }
+    /* Hero: split layout, unlike the full-bleed bachelorette hero */
+    .gw-hero { background: var(--sand); }
+    .gw-hero .hero-img { min-height: 380px; height: 100%; background: url('../images/folly-beach-girls-weekend-hero.png') center/cover no-repeat, linear-gradient(135deg, #f7b267 0%, #6fd0e6 55%, #1f4e79 100%); }
+    .gw-hero h1 { font-weight: 300; font-size: clamp(2.2rem, 4.6vw, 3.4rem); color: var(--navy); }
+    .gw-hero h1 strong { font-weight: 700; color: var(--coral-dark); }
+    .gw-hero .lead { font-size: 1.12rem; }
+    .breadcrumb a { color: var(--muted); }
+    .kicker { text-transform: uppercase; letter-spacing: .2em; font-size: .78rem; color: var(--coral-dark); font-weight: 700; }
 
-    .section { padding: 70px 0; }
-    .bg-sand { background: var(--sand); }
-    .eyebrow { text-transform: uppercase; letter-spacing: .2em; font-size: .78rem; color: var(--coral-dark); font-weight: 700; }
-    .section-title { font-weight: 300; font-size: clamp(1.8rem, 3.2vw, 2.5rem); color: var(--navy); }
-    .section-num {
-      display: inline-flex; align-items: center; justify-content: center;
-      width: 44px; height: 44px; background: var(--coral); color: var(--navy-deep);
-      font-weight: 700; margin-right: .8rem; font-size: 1.1rem;
-    }
+    /* Itinerary article */
+    .itin { font-size: 1.04rem; line-height: 1.85; }
+    .itin h2 { font-weight: 300; color: var(--navy); font-size: clamp(1.6rem, 3vw, 2.1rem); margin: 3rem 0 1rem; scroll-margin-top: 90px; }
+    .itin h2:first-of-type { margin-top: 0; }
+    .itin .day { display: inline-block; background: var(--coral); color: var(--navy-deep); font-weight: 700; font-size: .75rem; letter-spacing: .16em; text-transform: uppercase; padding: .35rem .75rem; margin-bottom: .2rem; }
+    .itin a { text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 3px; }
+    .itin figure img { width: 100%; aspect-ratio: 16 / 9; object-fit: cover; }
+    .itin figure .ph { background: linear-gradient(135deg, #f7b267, #3a9ad9); }
+    .itin figcaption { font-size: .85rem; color: var(--muted); margin-top: .5rem; }
 
-    .jump-links a { display: inline-block; border: 1px solid var(--line); padding: .55rem 1.1rem; margin: 0 .35rem .5rem 0; color: var(--navy); font-size: .85rem; letter-spacing: .08em; text-transform: uppercase; background: #fff; }
-    .jump-links a:hover { background: var(--coral-dark); color: #fff; border-color: var(--coral-dark); }
-
-    /* Photo cards */
-    .photo-card { background: #fff; height: 100%; display: flex; flex-direction: column; box-shadow: 0 6px 24px rgba(31,78,121,.08); transition: transform .2s, box-shadow .2s; }
-    .photo-card:hover { transform: translateY(-4px); box-shadow: 0 16px 34px rgba(31,78,121,.14); }
-    .photo-card .ph { position: relative; aspect-ratio: 4 / 3; overflow: hidden; }
-    .photo-card .ph img { width: 100%; height: 100%; object-fit: cover; display: block; }
-    .photo-card .ph .badge-tag {
-      position: absolute; left: 0; top: 0; background: var(--navy); color: #fff;
-      font-size: .7rem; letter-spacing: .16em; text-transform: uppercase; padding: .45rem .8rem; font-weight: 600;
-    }
-    .photo-card .body { padding: 1.4rem; flex: 1; display: flex; flex-direction: column; }
-    .photo-card h3 { font-size: 1.2rem; font-weight: 600; color: var(--navy); margin-bottom: .5rem; }
-    .photo-card p { font-size: .95rem; margin-bottom: .9rem; }
-    .photo-card .meta { margin-top: auto; font-size: .82rem; color: var(--muted); }
-    .photo-card h3 a { color: var(--navy); }
-    .photo-card h3 a:hover { color: var(--coral-dark); }
-    .photo-card .visit { display: inline-block; margin-top: .8rem; font-size: .78rem; font-weight: 700; letter-spacing: .14em; text-transform: uppercase; color: var(--coral-dark); }
-    .photo-card .visit:hover { color: var(--navy); }
-    .photo-card .visit i { font-size: .7rem; margin-left: .2rem; }
-    .photo-card .meta i { color: var(--coral-dark); margin-right: .3rem; }
-    /* Gradient fallbacks show until your photo is in /images */
-    .g1 { background: linear-gradient(135deg, #f7b267, #3a9ad9); }
-    .g2 { background: linear-gradient(135deg, #8cc63f, #2b7fbf); }
-    .g3 { background: linear-gradient(135deg, #f7b267, #f25f5c); }
-    .g4 { background: linear-gradient(135deg, #6fd0e6, #1f4e79); }
-    .g5 { background: linear-gradient(135deg, #e9d8a6, #8cc63f); }
-    .g6 { background: linear-gradient(135deg, #3a9ad9, #173b5c); }
-
-    .tip-bar { background: var(--navy); color: #dbeef9; padding: 1.4rem 1.6rem; margin-top: 2.5rem; }
-    .tip-bar i { color: var(--lime); margin-right: .5rem; }
-    .tip-bar strong { color: #fff; }
+    /* Sidebar snapshot */
+    .snapshot { background: var(--sand); border-top: 4px solid var(--coral); padding: 1.6rem; position: sticky; top: 90px; }
+    .snapshot h2 { font-size: 1.15rem; font-weight: 700; color: var(--navy); letter-spacing: .04em; }
+    .snapshot ol { padding-left: 1.1rem; margin: 0; }
+    .snapshot li { margin-bottom: .55rem; font-size: .93rem; }
+    .snapshot .small-note { font-size: .85rem; color: var(--muted); }
 
     .cta-band { background: linear-gradient(135deg, var(--coral-dark), var(--navy)); color: #fff; }
-    .btn-ocean { background: var(--ocean); color: #fff; border-radius: 0; text-transform: uppercase; letter-spacing: .14em; font-size: .85rem; padding: .9rem 1.8rem; border: 0; }
-    .btn-ocean:hover { background: var(--navy); color: #fff; }
     .btn-lime { background: var(--lime); color: var(--navy-deep); border-radius: 0; text-transform: uppercase; letter-spacing: .14em; font-size: .85rem; font-weight: 700; padding: .9rem 1.8rem; border: 0; }
     .btn-lime:hover { background: #fff; color: var(--navy); }
 
@@ -118,7 +82,11 @@
     .site-footer a { color: var(--ink); }
     .site-footer a:hover { color: var(--ocean); }
 
-    @media (max-width: 991.98px) { .main-nav .nav-link { padding: .9rem 1rem !important; border-bottom: 0; } }
+    @media (max-width: 991.98px) {
+      .main-nav .nav-link { padding: .9rem 1rem !important; border-bottom: 0; }
+      .snapshot { position: static; }
+      .gw-hero .hero-img { min-height: 260px; }
+    }
   </style>
 
   <script type="application/ld+json">
@@ -127,22 +95,21 @@
     "@graph": [
       {
         "@type": "Article",
-        "@id": "https://www.follybeachnow.com/blog/folly-beach-girls-weekend.html#article",
-        "headline": "Folly Beach Girls Weekend Guide",
-        "description": "Sunset cruises, paddleboarding, where to eat, brunch with friends and cozy places to stay for a girls trip to Folly Beach.",
-        "image": "https://www.follybeachnow.com/images/folly-beach-girls-weekend-hero.png",
-        "author": { "@type": "Organization", "name": "Folly Beach Now" },
-        "publisher": { "@id": "https://www.follybeachnow.com/#organization" },
-        "mainEntityOfPage": "https://www.follybeachnow.com/blog/folly-beach-girls-weekend.html",
-        "about": { "@type": "Place", "name": "Folly Beach, South Carolina" },
-        "dateModified": "2026-09-25"
+        "@id": "https://follybeachnow.com/blog/folly-beach-girls-weekend.html#article",
+        "headline": "Folly Beach Girls Weekend: A Relaxed 3-Day Itinerary",
+        "description": "A day-by-day girls trip to Folly Beach, SC: paddling the Folly River, a women's surf class, Center Street shopping, long dinners and slow mornings.",
+        "image": "https://follybeachnow.com/images/folly-beach-girls-weekend-hero.png",
+        "author": { "@type": "Organization", "name": "Folly Beach Now", "url": "https://follybeachnow.com/" },
+        "publisher": { "@id": "https://follybeachnow.com/#organization" },
+        "mainEntityOfPage": "https://follybeachnow.com/blog/folly-beach-girls-weekend.html",
+        "about": { "@id": "https://follybeachnow.com/#folly-beach" },
+        "dateModified": "2026-12-20"
       },
       {
         "@type": "BreadcrumbList",
         "itemListElement": [
-          { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.follybeachnow.com/" },
-          { "@type": "ListItem", "position": 2, "name": "Blog", "item": "https://www.follybeachnow.com/blog.html" },
-          { "@type": "ListItem", "position": 3, "name": "Folly Beach Girls Weekend", "item": "https://www.follybeachnow.com/blog/folly-beach-girls-weekend.html" }
+          { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://follybeachnow.com/" },
+          { "@type": "ListItem", "position": 2, "name": "Folly Beach Girls Weekend", "item": "https://follybeachnow.com/blog/folly-beach-girls-weekend.html" }
         ]
       }
     ]
@@ -154,8 +121,8 @@
 
   <header class="py-4">
     <div class="container d-md-flex align-items-center gap-4">
-      <a href="../index.html" class="brand-logo d-inline-block" aria-label="Folly Beach Now home">Folly Beach <span>Now</span></a>
-      <p class="brand-tagline mb-0 mt-2 mt-md-0">Everything you need to stay current on Folly Beach</p>
+      <a href="/" class="brand-logo d-inline-block" aria-label="Folly Beach Now home">Folly Beach <span>Now</span></a>
+      <p class="brand-tagline mb-0 mt-2 mt-md-0">Your guide to Folly Beach, South Carolina</p>
     </div>
   </header>
 
@@ -166,374 +133,115 @@
       </button>
       <div class="collapse navbar-collapse" id="mainNav">
         <ul class="navbar-nav me-auto">
-          <li class="nav-item"><a class="nav-link" href="../index.html">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="/">Home</a></li>
           <li class="nav-item"><a class="nav-link" href="../events.html">Events</a></li>
           <li class="nav-item"><a class="nav-link" href="../dining.html">Dining</a></li>
-          <li class="nav-item"><a class="nav-link active" href="../blog/folly-beach-bachelorette-party.html">Bachelorettes</a></li>
+          <li class="nav-item"><a class="nav-link" href="/#things-to-do">Things To Do</a></li>
+          <li class="nav-item"><a class="nav-link" href="folly-beach-bachelorette-party.html">Bachelorette</a></li>
+          <li class="nav-item"><a class="nav-link active" aria-current="page" href="folly-beach-girls-weekend.html">Girls Weekend</a></li>
           <li class="nav-item"><a class="nav-link" href="../about.html">About</a></li>
           <li class="nav-item"><a class="nav-link" href="../contact.html">Contact</a></li>
         </ul>
-        <div class="nav-social d-none d-lg-flex">
-          <a href="#" aria-label="Facebook"><i class="bi bi-facebook"></i></a>
-          <a href="#" aria-label="Instagram"><i class="bi bi-instagram"></i></a>
-          <a href="#" aria-label="X"><i class="bi bi-twitter-x"></i></a>
-          <a href="#" aria-label="YouTube"><i class="bi bi-youtube"></i></a>
-        </div>
       </div>
     </div>
   </nav>
 
   <main>
     <!-- HERO -->
-    <section class="page-hero">
-      <div class="container pb-5 pt-5">
-        <nav aria-label="breadcrumb">
-          <ol class="breadcrumb mb-3">
-            <li class="breadcrumb-item"><a href="../index.html">Home</a></li>
-            <li class="breadcrumb-item"><a href="../blog.html">Blog</a></li>
-            <li class="breadcrumb-item active" aria-current="page">Folly Beach Girls Weekend</li>
-          </ol>
-        </nav>
-        <h1 class="mb-3"><strong>Folly Beach</strong> Girls Weekend</h1>
-        <p class="lead mb-0">Slow mornings, sunset cruises, salty hair and long dinners with your best friends. Here's how to plan a laid-back girls trip to Folly Beach.</p>
-      </div>
-    </section>
-
-    <!-- INTRO -->
-    <section class="section pb-4">
-      <div class="container">
-        <div class="row justify-content-center">
-          <div class="col-lg-9 text-center">
-            <p class="eyebrow">Friends, Sun &amp; Salt Air</p>
-            <h2 class="section-title mb-3">A Girls Trip to Folly Beach, Done Right</h2>
-            <p>Whether it's a birthday, a college reunion or just a long-overdue catch-up, Folly Beach is an easy yes for a girls getaway. The island is small and walkable, the vibe is relaxed and the ocean does most of the work. You can spend the whole trip barefoot, then drive 20 minutes into Charleston if the group wants a day of shopping downtown.</p>
-            <p class="mb-4">This guide covers the whole girls weekend in order: easygoing activities, where to eat, brunch with the crew and where to stay together.</p>
-            <div class="jump-links">
-              <a href="#activities">1. Activities</a>
-              <a href="#where-to-eat">2. Where to Eat</a>
-              <a href="#brunch">3. Brunch</a>
-              <a href="#where-to-stay">4. Where to Stay</a>
+    <section class="gw-hero">
+      <div class="container-fluid px-0">
+        <div class="row g-0 align-items-stretch">
+          <div class="col-lg-6 order-lg-2"><div class="hero-img" role="img" aria-label="Friends walking on Folly Beach at golden hour"></div></div>
+          <div class="col-lg-6 order-lg-1 d-flex align-items-center">
+            <div class="p-4 p-lg-5">
+              <nav aria-label="breadcrumb">
+                <ol class="breadcrumb mb-3 small">
+                  <li class="breadcrumb-item"><a href="/">Home</a></li>
+                  <li class="breadcrumb-item active" aria-current="page">Girls Weekend</li>
+                </ol>
+              </nav>
+              <p class="kicker mb-2">Friday to Sunday</p>
+              <h1 class="mb-3"><strong>Folly Beach</strong> Girls Weekend</h1>
+              <p class="lead mb-0">A slow, easy three-day girls trip: oysters on the drive in, a morning on the Folly River, a surf class you'll laugh through, one long dinner and nowhere you have to be on Sunday.</p>
             </div>
           </div>
         </div>
       </div>
     </section>
 
-    <!-- 1. ACTIVITIES -->
-    <section class="section" id="activities">
-      <div class="container">
-        <div class="d-flex align-items-center mb-2"><span class="section-num">1</span><p class="eyebrow mb-0">Things To Do</p></div>
-        <h2 class="section-title mb-2">Girls Weekend Activities on Folly Beach</h2>
-        <p class="mb-5" style="max-width:760px">Keep the schedule light: one thing on the water, one thing on the sand and plenty of time for nothing at all. These are the girls trip activities worth planning around.</p>
+    <section class="py-5">
+      <div class="container py-lg-4">
+        <div class="row g-5">
 
-        <div class="row g-4">
-          <div class="col-md-6 col-lg-4">
-            <article class="photo-card">
-              <div class="ph g1">
-                <img src="../images/girls-weekend-sunset-cruise.png" alt="Friends on a sunset cruise near Folly Beach" loading="lazy" onerror="this.style.display='none'">
-                <span class="badge-tag">Sunset Cruise</span>
-              </div>
-              <div class="body">
-                <h3><a href="https://www.follytiki.com/" target="_blank" rel="noopener">Sunset Cruise With Folly Tiki</a></h3>
-                <p>Folly Tiki runs public sunset cruises on its tiki catamaran as well as private charters. It's a low-effort way to see dolphins and watch the sky turn pink with your friends.</p>
-                <div class="meta"><i class="bi bi-sunset-fill"></i>Public cruises or private charters</div>
-                <a class="visit" href="https://www.follytiki.com/" target="_blank" rel="noopener">Visit Website <i class="bi bi-box-arrow-up-right"></i></a>
-              </div>
-            </article>
-          </div>
-          <div class="col-md-6 col-lg-4">
-            <article class="photo-card">
-              <div class="ph g2">
-                <img src="../images/girls-weekend-paddleboard-marsh.png" alt="Paddleboarding through the Folly River marsh" loading="lazy" onerror="this.style.display='none'">
-                <span class="badge-tag">On the Water</span>
-              </div>
-              <div class="body">
-                <h3><a href="https://charlestonsupsafaris.com/" target="_blank" rel="noopener">Paddleboard the Folly River Marsh</a></h3>
-                <p>A guided stand-up paddleboard or kayak tour through the calm creeks behind the island. You'll get marsh views, birds, maybe a dolphin, and a workout that doesn't feel like one.</p>
-                <div class="meta"><i class="bi bi-water"></i>Beginner-friendly, morning is calmest</div>
-                <a class="visit" href="https://charlestonsupsafaris.com/" target="_blank" rel="noopener">Book a Paddle Tour <i class="bi bi-box-arrow-up-right"></i></a>
-              </div>
-            </article>
-          </div>
-          <div class="col-md-6 col-lg-4">
-            <article class="photo-card">
-              <div class="ph g3">
-                <img src="../images/girls-weekend-surf-lesson.png" alt="Group surf lesson on Folly Beach" loading="lazy" onerror="this.style.display='none'">
-                <span class="badge-tag">Try Something New</span>
-              </div>
-              <div class="body">
-                <h3><a href="http://www.shakasurfschool.com/" target="_blank" rel="noopener">Group Surf Lesson</a></h3>
-                <p>Folly is the East Coast's laid-back surf town, and the gentle beach breaks are great for first-timers. Book a group lesson and cheer each other on when someone finally stands up.</p>
-                <div class="meta"><i class="bi bi-tsunami"></i>Lessons available on the island</div>
-                <a class="visit" href="http://www.shakasurfschool.com/" target="_blank" rel="noopener">Book a Lesson <i class="bi bi-box-arrow-up-right"></i></a>
-              </div>
-            </article>
-          </div>
-          <div class="col-md-6 col-lg-4">
-            <article class="photo-card">
-              <div class="ph g5">
-                <img src="../images/girls-weekend-center-street-shopping.png" alt="Shopping on Center Street in Folly Beach" loading="lazy" onerror="this.style.display='none'">
-                <span class="badge-tag">Shopping</span>
-              </div>
-              <div class="body">
-                <h3><a href="https://mckevlins.com/" target="_blank" rel="noopener">Shop Center Street</a></h3>
-                <p>Browse beachy boutiques, surf shops like the long-running McKevlin's and souvenir stores along Center Street. Grab an iced coffee and take your time.</p>
-                <div class="meta"><i class="bi bi-bag-heart-fill"></i>Center Street, Folly Beach</div>
-                <a class="visit" href="https://mckevlins.com/" target="_blank" rel="noopener">McKevlin's Surf Shop <i class="bi bi-box-arrow-up-right"></i></a>
-              </div>
-            </article>
-          </div>
-          <div class="col-md-6 col-lg-4">
-            <article class="photo-card">
-              <div class="ph g4">
-                <img src="../images/girls-weekend-county-park-beach-day.png" alt="Relaxing beach day at Folly Beach County Park" loading="lazy" onerror="this.style.display='none'">
-                <span class="badge-tag">Beach Day</span>
-              </div>
-              <div class="body">
-                <h3><a href="https://www.ccprc.com/61/Folly-Beach-County-Park" target="_blank" rel="noopener">Quiet Beach Day at the County Park</a></h3>
-                <p>Folly Beach County Park on the west end of the island is quieter than the pier area, and it has restrooms and showers. Pack books, snacks and a big blanket for a real reset day.</p>
-                <div class="meta"><i class="bi bi-info-circle-fill"></i>West end of Folly Beach</div>
-                <a class="visit" href="https://www.ccprc.com/61/Folly-Beach-County-Park" target="_blank" rel="noopener">Park Info <i class="bi bi-box-arrow-up-right"></i></a>
-              </div>
-            </article>
-          </div>
-          <div class="col-md-6 col-lg-4">
-            <article class="photo-card">
-              <div class="ph g6">
-                <img src="../images/michael.png" alt="Sunrise walk on the Folly Beach Pier" loading="lazy" onerror="this.style.display='none'">
-                <span class="badge-tag">Entertainer</span>
-              </div>
-              <div class="body">
-                <h3><a href="http://michaelatyourplace.com">Michael At Your Place</a></h3>
-                <p>Dont leave your airbnb a interactive energetic show is coming to you, just call or text to book.</p>
-                <div class="meta"><i class="bi bi-sunrise-fill"></i>Folly Beach Pier</div>
-                <a class="visit" href="http://michaelatyourplace.com">Book a Show <i class="bi bi-box-arrow-up-right"></i></a>
-              </div>
-            </article>
-          </div>
+          <!-- ITINERARY -->
+          <article class="col-lg-8 itin">
+            <p>Some trips with friends are about staying out late. This one isn't. A Folly Beach girls weekend works best when the plan is thin: one thing on the water, one thing in town, one dinner worth dressing for, and long stretches of porch time in between. The island is small enough that you'll park once on Friday and walk everywhere after that. The itinerary below assumes a Friday afternoon arrival and a Sunday afternoon drive home. Shuffle it however the group likes.</p>
+
+            <span class="day">Friday</span>
+            <h2 id="friday">Friday Starts With Oysters on the Way In</h2>
+            <p>Folly Road takes you over the marsh and onto the island, and the best first stop is just before the bridge. Turn down Bowens Island Road to <a href="https://bowensisland.com/" target="_blank" rel="noopener">Bowens Island Restaurant</a>, a screened-in seafood shack on the creek that has been around since 1946. It's open until 9:30 p.m. on Fridays, and steamed oysters start at 4 p.m. A bucket of oysters as the sun drops over the marsh sets the pace for the whole weekend.</p>
+            <p>Once you've checked in, walk to the Folly River side of the island for the last of the light. The ocean side faces east, so the real sunsets happen over the marsh. Folly River Park, at the top of Center Street, is the easy spot. If anyone's still hungry, the deck at <a href="https://www.loggerheadsbg.com/" target="_blank" rel="noopener">Loggerhead's Beach Grill</a> on West Ashley Avenue serves until 10 p.m., often with a band playing.</p>
+
+            <figure class="my-4"><div class="ph"><img src="../images/girls-weekend-paddleboard-marsh.png" alt="Friends paddleboarding through the Folly River marsh" loading="lazy" onerror="this.style.display='none'"></div><figcaption>The Folly River is calm in the morning, which makes it ideal for first-time paddlers.</figcaption></figure>
+
+            <span class="day">Saturday</span>
+            <h2 id="saturday-morning">Saturday Morning Belongs to the Water</h2>
+            <p>Grab coffee early. Dead Low Cafe on East Ashley Avenue opens at 7:30 a.m. Thursday through Sunday and makes Springbok coffee, matcha and vegan and gluten-free baked goods. Then pick your water.</p>
+            <p>For something calm, <a href="https://charlestonsupsafaris.com/" target="_blank" rel="noopener">Charleston SUP Safaris</a> runs guided paddleboard tours from the Folly River out of its shop at 83 Center Street. The creeks behind the island are flat in the morning, and dolphins are common. For something sillier, <a href="http://www.shakasurfschool.com/" target="_blank" rel="noopener">Shaka Surf School</a> at the 6th Street East beach offers semi-private and small-group lessons plus Saturday group classes just for women. Somebody will stand up on the first wave and somebody won't stand up at all, and both make the weekend's best story.</p>
+
+            <figure class="my-4"><div class="ph"><img src="../images/girls-weekend-center-street-shopping.png" alt="Shopping on Center Street in Folly Beach" loading="lazy" onerror="this.style.display='none'"></div><figcaption>Center Street is a five-block walk from the river to the pier.</figcaption></figure>
+
+            <h2 id="saturday-afternoon">Saturday Afternoon on Center Street and the Sand</h2>
+            <p>Rinse off and wander Center Street. <a href="https://www.mckevlins.com/" target="_blank" rel="noopener">McKevlin's Surf Shop</a> at 8 Center Street has been there since 1965 and is worth a browse even if nobody surfs. <a href="https://www.oceansurfshop.com/" target="_blank" rel="noopener">Ocean Surf Shop</a> is a few doors up at No. 31, and the boutiques and souvenir shops in between are made for matching-sweatshirt decisions. For a light lunch, Playa Baya at 18 Center Street makes açaí bowls and real-fruit smoothies. For a treat, 3 Gulls Creamery on East Huron Avenue scoops more than 40 flavors.</p>
+            <p>Spend the rest of the afternoon on the quiet end of the island. <a href="https://ccprc.com/1414" target="_blank" rel="noopener">Folly Beach County Park</a> on West Ashley Avenue has paid parking, restrooms and outdoor showers, and the crowd thins out the farther you walk from the pier. Pack books, a speaker kept low, and a cooler of water and soda. Alcohol and glass aren't allowed on the beach, so save the wine for the porch.</p>
+
+            <figure class="my-4"><div class="ph"><img src="../images/girls-weekend-alfredos.png" alt="Pasta dinner with friends at Alfredo's on Folly" loading="lazy" onerror="this.style.display='none'"></div></figure>
+
+            <h2 id="saturday-night">Saturday Night Is One Long Dinner</h2>
+            <p>Make this the night everyone does their hair. <a href="https://alfredosonfolly.com/" target="_blank" rel="noopener">Alfredo's on Folly</a> at 106 West Hudson Avenue makes fresh pasta, antipasti and salads in a small, cozy room, which makes for a welcome break from fried seafood. Call ahead for a group. If the crew wants the ocean in view instead, <a href="https://www.ritasseasidegrille.com/" target="_blank" rel="noopener">Rita's Seaside Grille</a> has a patio by the pier with live music. For sushi, Catch 23 at 10 Center Street is the dressier choice.</p>
+            <p>After dinner, take a slow lap down Center Street and head back to the rental. If the weekend doubles as a birthday, <a href="https://michaelatyourplace.com">Michael At Your Place</a> brings an interactive, high-energy show to your rental, so nobody has to go back out. Otherwise, it's a porch, a speaker and the conversation you've been saving up all year.</p>
+
+            <span class="day">Sunday</span>
+            <h2 id="sunday">Sunday Means a Slow Morning and the Scenic Way Home</h2>
+            <p>Sleep in. Rita's switches to brunch on weekends, so it's an easy, unhurried send-off a block from the beach. Take one last walk out on the Folly Beach Pier, which runs more than 1,000 feet over the ocean, before you pack up.</p>
+            <p>On the drive out, take a 20-minute detour to the <a href="https://www.charleston-sc.gov/153/Angel-Oak" target="_blank" rel="noopener">Angel Oak</a> on Johns Island. The city-owned live oak is several hundred years old, its limbs sprawl across the ground, and it's free to visit. On Sundays the park opens at 1 p.m., so it fits neatly after brunch. It makes a great final group photo.</p>
+
+            <figure class="my-4"><div class="ph"><img src="../images/girls-weekend-marsh-view-home.png" alt="Marsh-view rental porch at sunset on Folly Beach" loading="lazy" onerror="this.style.display='none'"></div><figcaption>River-side rentals trade ocean views for marsh sunsets from the porch.</figcaption></figure>
+
+            <h2 id="where-to-stay">A Small Group Should Rent a Cottage</h2>
+            <p>For four to eight friends, a three- or four-bedroom cottage a few blocks back from the beach is the sweet spot. Look for a screened porch, an outdoor shower and a walk of ten minutes or less to Center Street. River-side homes along the Folly River are often quieter and better value, and they get the sunsets. Our <a href="folly-beach-vacation.html">Folly Beach vacation planner</a> breaks down the beach side versus the river side, golf cart rules and the best time of year to book.</p>
+
+            <h2 id="planning">Planning Notes for the Weekend</h2>
+            <p>Spring and fall are the best seasons for a girls trip: warm water, thinner crowds and easier parking. If your dates land on Feb. 20, 2027, the Sea &amp; Sand Festival takes over Center Street. Check the <a href="../events.html">Folly Beach events calendar</a> to see what's on during your weekend. Carpool in and park once, because street parking requires all four tires off the pavement and is enforced. The <a href="/#beach-rules">beach and parking rules</a> cover the rest, and the <a href="../dining.html">full restaurant guide</a> has backup picks if a wait is too long.</p>
+          </article>
+
+          <!-- SIDEBAR -->
+          <aside class="col-lg-4">
+            <div class="snapshot">
+              <h2 class="mb-3">The Weekend at a Glance</h2>
+              <ol>
+                <li><strong>Fri evening:</strong> <a href="#friday">oysters at Bowens Island, marsh sunset</a></li>
+                <li><strong>Sat morning:</strong> <a href="#saturday-morning">paddleboard tour or women's surf class</a></li>
+                <li><strong>Sat afternoon:</strong> <a href="#saturday-afternoon">Center Street shops, quiet beach at the County Park</a></li>
+                <li><strong>Sat night:</strong> <a href="#saturday-night">long dinner, then porch time</a></li>
+                <li><strong>Sunday:</strong> <a href="#sunday">brunch, pier walk, Angel Oak on the way home</a></li>
+              </ol>
+              <hr>
+              <p class="small-note mb-2"><strong>Best for:</strong> 4&ndash;8 friends, birthdays, reunions, long-overdue catch-ups</p>
+              <p class="small-note mb-0"><strong>Drive from downtown Charleston:</strong> about 20 minutes</p>
+            </div>
+          </aside>
+
         </div>
-
-        <div class="tip-bar"><i class="bi bi-lightbulb-fill"></i><strong>Leave room to do nothing.</strong> The best part of a Folly Beach girls weekend is usually the unplanned afternoon on the porch, so don't overbook it.</div>
-      </div>
-    </section>
-
-    <!-- 2. WHERE TO EAT -->
-    <section class="section bg-sand" id="where-to-eat">
-      <div class="container">
-        <div class="d-flex align-items-center mb-2"><span class="section-num">2</span><p class="eyebrow mb-0">Long Dinners</p></div>
-        <h2 class="section-title mb-2">Where to Eat on a Girls Trip to Folly Beach</h2>
-        <p class="mb-5" style="max-width:760px">Mix one "dress up a little" dinner with easy, sandy-feet meals. These are our picks for eating well with friends on the island.</p>
-
-        <div class="row g-4">
-          <div class="col-md-6 col-lg-4">
-            <article class="photo-card">
-              <div class="ph g4">
-                <img src="../images/girls-weekend-blu-oceanfront.png" alt="Oceanfront dinner at BLU at Tides Folly Beach" loading="lazy" onerror="this.style.display='none'">
-                <span class="badge-tag">Dinner With a View</span>
-              </div>
-              <div class="body">
-                <h3><a href="https://www.tidesfollybeach.com/eat/" target="_blank" rel="noopener">BLU Oceanfront Dining</a></h3>
-                <p>Fresh seafood with the ocean and the pier right in front of you, inside the Tides hotel. It's the pick for the one night everyone actually does their hair.</p>
-                <div class="meta"><i class="bi bi-geo-alt-fill"></i>1 Center St (at Tides Folly Beach)</div>
-                <a class="visit" href="https://www.tidesfollybeach.com/eat/" target="_blank" rel="noopener">Visit Website <i class="bi bi-box-arrow-up-right"></i></a>
-              </div>
-            </article>
-          </div>
-          <div class="col-md-6 col-lg-4">
-            <article class="photo-card">
-              <div class="ph g3">
-                <img src="../images/girls-weekend-ritas-seaside-grille.png" alt="Seafood and drinks at Rita's Seaside Grille, Folly Beach" loading="lazy" onerror="this.style.display='none'">
-                <span class="badge-tag">Island Staple</span>
-              </div>
-              <div class="body">
-                <h3><a href="https://ritasseasidegrille.com/" target="_blank" rel="noopener">Rita's Seaside Grille</a></h3>
-                <p>A colorful, locally owned spot steps from the beach, with indoor and outdoor seating, frequent live music and a menu everyone can agree on.</p>
-                <div class="meta"><i class="bi bi-geo-alt-fill"></i>Center Street</div>
-                <a class="visit" href="https://ritasseasidegrille.com/" target="_blank" rel="noopener">Visit Website <i class="bi bi-box-arrow-up-right"></i></a>
-              </div>
-            </article>
-          </div>
-          <div class="col-md-6 col-lg-4">
-            <article class="photo-card">
-              <div class="ph g2">
-                <img src="../images/girls-weekend-loggerheads.png" alt="Local flounder at Loggerhead's Beach Grill, Folly Beach" loading="lazy" onerror="this.style.display='none'">
-                <span class="badge-tag">Local Catch</span>
-              </div>
-              <div class="body">
-                <h3><a href="https://www.loggerheadsbg.com/" target="_blank" rel="noopener">Loggerhead's Beach Grill</a></h3>
-                <p>A laid-back beach grill known for local seafood. Order the blackened flounder and a round of cold drinks.</p>
-                <div class="meta"><i class="bi bi-geo-alt-fill"></i>Folly Beach</div>
-                <a class="visit" href="https://www.loggerheadsbg.com/" target="_blank" rel="noopener">Visit Website <i class="bi bi-box-arrow-up-right"></i></a>
-              </div>
-            </article>
-          </div>
-          <div class="col-md-6 col-lg-4">
-            <article class="photo-card">
-              <div class="ph g5">
-                <img src="../images/girls-weekend-alfredos.png" alt="Italian dinner at Alfredo's on Folly Beach" loading="lazy" onerror="this.style.display='none'">
-                <span class="badge-tag">Pasta Night</span>
-              </div>
-              <div class="body">
-                <h3><a href="https://alfredosonfolly.com/" target="_blank" rel="noopener">Alfredo's on Folly</a></h3>
-                <p>When the group needs a break from seafood, this cozy Italian spot delivers comforting pasta and a friendly, family-run feel.</p>
-                <div class="meta"><i class="bi bi-geo-alt-fill"></i>Folly Beach</div>
-                <a class="visit" href="https://alfredosonfolly.com/" target="_blank" rel="noopener">Visit Website <i class="bi bi-box-arrow-up-right"></i></a>
-              </div>
-            </article>
-          </div>
-          <div class="col-md-6 col-lg-4">
-            <article class="photo-card">
-              <div class="ph g1">
-                <img src="../images/girls-weekend-drop-in-deli.png" alt="Beach sandwiches from The Drop In Bar and Deli" loading="lazy" onerror="this.style.display='none'">
-                <span class="badge-tag">Beach Lunch</span>
-              </div>
-              <div class="body">
-                <h3><a href="https://dropindeli.com/" target="_blank" rel="noopener">The Drop In Bar &amp; Deli</a></h3>
-                <p>Big sandwiches and a local, low-key feel. Pick up lunch on your way to the sand, or stop back later for a drink.</p>
-                <div class="meta"><i class="bi bi-geo-alt-fill"></i>Folly Beach</div>
-                <a class="visit" href="https://dropindeli.com/" target="_blank" rel="noopener">Visit Website <i class="bi bi-box-arrow-up-right"></i></a>
-              </div>
-            </article>
-          </div>
-          <div class="col-md-6 col-lg-4">
-            <article class="photo-card">
-              <div class="ph g6">
-                <img src="../images/girls-weekend-bowens-island.png" alt="Oysters at Bowen's Island Restaurant near Folly Beach" loading="lazy" onerror="this.style.display='none'">
-                <span class="badge-tag">Worth the Drive</span>
-              </div>
-              <div class="body">
-                <h3><a href="https://bowensisland.com/" target="_blank" rel="noopener">Bowen's Island Restaurant</a></h3>
-                <p>A Lowcountry institution just off the island on the way to Folly. Come for oysters and marsh sunsets in a place with real character.</p>
-                <div class="meta"><i class="bi bi-signpost-fill"></i>Short drive from Folly Beach</div>
-                <a class="visit" href="https://bowensisland.com/" target="_blank" rel="noopener">Visit Website <i class="bi bi-box-arrow-up-right"></i></a>
-              </div>
-            </article>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- 3. BRUNCH -->
-    <section class="section" id="brunch">
-      <div class="container">
-        <div class="d-flex align-items-center mb-2"><span class="section-num">3</span><p class="eyebrow mb-0">Slow Mornings</p></div>
-        <h2 class="section-title mb-2">Girls Weekend Brunch on Folly Beach</h2>
-        <p class="mb-5" style="max-width:760px">No alarms, no rush. Pick one sit-down brunch for the crew and keep a grab-and-go spot in your back pocket for early beach mornings.</p>
-
-        <div class="row g-4">
-          <div class="col-md-6 col-lg-4">
-            <article class="photo-card">
-              <div class="ph g3">
-                <img src="../images/girls-weekend-brunch-ritas.png" alt="Mimosas and brunch at Rita's Seaside Grille" loading="lazy" onerror="this.style.display='none'">
-                <span class="badge-tag">Mimosas</span>
-              </div>
-              <div class="body">
-                <h3><a href="https://ritasseasidegrille.com/" target="_blank" rel="noopener">Rita's Seaside Grille</a></h3>
-                <p>Easy breakfast classics, shrimp and grits and good mimosa options, all steps from the beach. It's a relaxed sit-down brunch for the whole group.</p>
-                <div class="meta"><i class="bi bi-geo-alt-fill"></i>Center Street</div>
-                <a class="visit" href="https://ritasseasidegrille.com/" target="_blank" rel="noopener">Visit Website <i class="bi bi-box-arrow-up-right"></i></a>
-              </div>
-            </article>
-          </div>
-          <div class="col-md-6 col-lg-4">
-            <article class="photo-card">
-              <div class="ph g2">
-                <img src="../images/girls-weekend-brunch-loggerheads.png" alt="Crab cake benedict brunch at Loggerhead's Beach Grill" loading="lazy" onerror="this.style.display='none'">
-                <span class="badge-tag">Lowcountry Brunch</span>
-              </div>
-              <div class="body">
-                <h3><a href="https://www.loggerheadsbg.com/" target="_blank" rel="noopener">Loggerhead's Beach Grill</a></h3>
-                <p>Lowcountry brunch done right: shrimp and grits, crab cake Benedict and a seafood omelet, plus a coffee worth lingering over.</p>
-                <div class="meta"><i class="bi bi-geo-alt-fill"></i>Folly Beach</div>
-                <a class="visit" href="https://www.loggerheadsbg.com/" target="_blank" rel="noopener">Visit Website <i class="bi bi-box-arrow-up-right"></i></a>
-              </div>
-            </article>
-          </div>
-          <div class="col-md-6 col-lg-4">
-            <article class="photo-card">
-              <div class="ph g5">
-                <img src="../images/girls-weekend-dead-low-cafe.png" alt="Bacon egg and cheese sandwich from Dead Low Cafe" loading="lazy" onerror="this.style.display='none'">
-                <span class="badge-tag">Grab &amp; Go</span>
-              </div>
-              <div class="body">
-                <h3><a href="https://www.enjoydeadlow.com/" target="_blank" rel="noopener">Dead Low Cafe</a></h3>
-                <p>The quick-breakfast move. Grab a hot bacon, egg and cheese and a coffee, then head straight for the sand.</p>
-                <div class="meta"><i class="bi bi-cup-hot-fill"></i>Takeout breakfast &amp; coffee</div>
-                <a class="visit" href="https://www.enjoydeadlow.com/" target="_blank" rel="noopener">Visit Website <i class="bi bi-box-arrow-up-right"></i></a>
-              </div>
-            </article>
-          </div>
-        </div>
-
-        <div class="tip-bar"><i class="bi bi-lightbulb-fill"></i><strong>Beat the wait.</strong> Weekend brunch lines on Folly build by mid-morning. Go early, or send one friend ahead to grab a table.</div>
-      </div>
-    </section>
-
-    <!-- 4. WHERE TO STAY -->
-    <section class="section bg-sand" id="where-to-stay">
-      <div class="container">
-        <div class="d-flex align-items-center mb-2"><span class="section-num">4</span><p class="eyebrow mb-0">Home Base</p></div>
-        <h2 class="section-title mb-2">Where to Stay for a Folly Beach Girls Getaway</h2>
-        <p class="mb-5" style="max-width:760px">Smaller groups have more options. A cozy cottage feels like a sleepover, a marsh-view house is perfect for sunset porch nights, and the oceanfront hotel keeps things easy.</p>
-
-        <div class="row g-4">
-          <div class="col-md-6 col-lg-4">
-            <article class="photo-card">
-              <div class="ph g5">
-                <img src="../images/girls-weekend-beach-cottage.png" alt="Cozy beach cottage rental on Folly Beach" loading="lazy" onerror="this.style.display='none'">
-                <span class="badge-tag">Cozy Cottage</span>
-              </div>
-              <div class="body">
-                <h3><a href="https://www.charlestoncoastvacations.com/vacation-rentals/" target="_blank" rel="noopener">Classic Folly Beach Cottage</a></h3>
-                <p>A 3&ndash;4 bedroom beach cottage a few blocks from the sand is the sweet spot for most girls trips. Look for a screened porch and an outdoor shower.</p>
-                <div class="meta"><i class="bi bi-house-heart-fill"></i>Best for 4&ndash;8 friends</div>
-                <a class="visit" href="https://www.charlestoncoastvacations.com/vacation-rentals/" target="_blank" rel="noopener">Browse Rentals <i class="bi bi-box-arrow-up-right"></i></a>
-              </div>
-            </article>
-          </div>
-          <div class="col-md-6 col-lg-4">
-            <article class="photo-card">
-              <div class="ph g2">
-                <img src="../images/girls-weekend-marsh-view-home.png" alt="Marsh-view rental home at sunset on Folly Beach" loading="lazy" onerror="this.style.display='none'">
-                <span class="badge-tag">Sunset Views</span>
-              </div>
-              <div class="body">
-                <h3><a href="https://www.charlestoncoastvacations.com/vacation-rentals/" target="_blank" rel="noopener">Marsh-View Home on the River Side</a></h3>
-                <p>Rentals facing the Folly River trade ocean views for some of the prettiest sunsets on the island. They're often quieter and better value, too.</p>
-                <div class="meta"><i class="bi bi-sunset-fill"></i>Folly River side of the island</div>
-                <a class="visit" href="https://www.charlestoncoastvacations.com/vacation-rentals/" target="_blank" rel="noopener">Browse Rentals <i class="bi bi-box-arrow-up-right"></i></a>
-              </div>
-            </article>
-          </div>
-          <div class="col-md-6 col-lg-4">
-            <article class="photo-card">
-              <div class="ph g4">
-                <img src="../images/girls-weekend-tides-hotel.png" alt="Oceanfront pool at Tides Folly Beach hotel" loading="lazy" onerror="this.style.display='none'">
-                <span class="badge-tag">Easy Mode</span>
-              </div>
-              <div class="body">
-                <h3><a href="https://www.tidesfollybeach.com/" target="_blank" rel="noopener">Tides Folly Beach Hotel</a></h3>
-                <p>Book a few oceanfront rooms side by side and let someone else make the beds. You get a beachfront pool, a tiki bar and the pier right outside.</p>
-                <div class="meta"><i class="bi bi-geo-alt-fill"></i>1 Center St, Folly Beach</div>
-                <a class="visit" href="https://www.tidesfollybeach.com/" target="_blank" rel="noopener">Visit Website <i class="bi bi-box-arrow-up-right"></i></a>
-              </div>
-            </article>
-          </div>
-        </div>
-
-        <div class="tip-bar"><i class="bi bi-lightbulb-fill"></i><strong>Travel light on cars.</strong> Parking on Folly fills up fast. Carpool in, park once and walk or bike everywhere for the rest of the weekend.</div>
       </div>
     </section>
 
     <!-- CTA -->
-    <section class="section cta-band">
-      <div class="container text-center">
-        <h2 class="section-title text-white mb-3">Celebrating a Bride-to-Be?</h2>
-        <p class="mx-auto mb-4" style="max-width:620px">If this trip comes with a veil, see our full <a href="folly-beach-bachelorette-party.html" class="text-white text-decoration-underline">Folly Beach bachelorette party</a> guide for party boats, bar hopping and big group stays.</p>
-        <div class="d-flex flex-wrap gap-3 justify-content-center">
-          <a href="folly-beach-bachelorette-party.html" class="btn btn-lime">Folly Beach Bachelorette Party</a>
-          <a href="../dining.html" class="btn btn-ocean">More Folly Dining</a>
-        </div>
+    <section class="py-5 cta-band">
+      <div class="container text-center py-lg-3">
+        <h2 class="fw-light mb-3">Is There a Bride in the Group?</h2>
+        <p class="mx-auto mb-4" style="max-width:620px">When the weekend comes with a veil and a party boat, our <a href="folly-beach-bachelorette-party.html" class="text-white text-decoration-underline">Folly Beach bachelorette party guide</a> covers the charters, the Center Street night out and big-group houses.</p>
+        <a href="folly-beach-bachelorette-party.html" class="btn btn-lime">Bachelorette Guide</a>
       </div>
     </section>
   </main>
@@ -541,11 +249,12 @@
   <div class="footer-stripe" aria-hidden="true"><span></span><span></span><span></span><span></span></div>
   <footer class="site-footer py-4">
     <div class="container d-md-flex justify-content-between align-items-center">
-      <span>&copy; <span id="year"></span> Folly Beach Now. All rights reserved.</span>
+      <span>&copy; <span id="year"></span> Folly Beach Now. Independent guide to Folly Beach, SC.</span>
       <span>
-        <a href="../index.html" class="me-3">Home</a>
+        <a href="/" class="me-3">Home</a>
         <a href="../events.html" class="me-3">Events</a>
         <a href="../dining.html" class="me-3">Dining</a>
+        <a href="/#beach-rules" class="me-3">Beach Rules</a>
         <a href="../about.html" class="me-3">About</a>
         <a href="../contact.html">Contact</a>
       </span>

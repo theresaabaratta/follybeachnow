@@ -3,14 +3,16 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Folly Beach Dining | Where to Eat on Folly Beach, SC | Folly Beach Now</title>
-  <meta name="description" content="Where to eat on Folly Beach, SC: fresh seafood, tacos and casual beach eats, brunch and coffee, bars with live music, and sweet treats on the island.">
-  <link rel="canonical" href="https://www.follybeachnow.com/dining.html">
+  <title>Folly Beach Restaurants | Where to Eat on Folly Beach, SC | Folly Beach Now</title>
+  <meta name="description" content="Where to eat on Folly Beach: oceanfront spots like Pinky's and Koko's on the Pier, seafood at Loggerhead's and the Crab Shack, breakfast at Lost Dog Cafe, tacos, brunch, bars and happy hours.">
+  <link rel="canonical" href="https://follybeachnow.com/dining.html">
 
   <meta property="og:type" content="website">
-  <meta property="og:title" content="Folly Beach Dining | Folly Beach Now">
-  <meta property="og:description" content="Seafood, casual eats, brunch, bars and dessert on Folly Beach, South Carolina.">
-  <meta property="og:url" content="https://www.follybeachnow.com/dining.html">
+  <meta property="og:site_name" content="Folly Beach Now">
+  <meta property="og:title" content="Folly Beach Restaurants | Folly Beach Now">
+  <meta property="og:description" content="Oceanfront dining, seafood, tacos, brunch, bars and ice cream on Folly Beach, South Carolina.">
+  <meta property="og:url" content="https://follybeachnow.com/dining.html">
+  <meta property="og:image" content="https://follybeachnow.com/images/og-folly-beach-now.png">
 
   <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
   <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
@@ -36,45 +38,44 @@
     .main-nav { background: var(--ocean); }
     .main-nav .nav-link { color: #fff !important; text-transform: uppercase; letter-spacing: .14em; font-size: .88rem; font-weight: 500; padding: 1.35rem 1.25rem !important; border-bottom: 4px solid transparent; }
     .main-nav .nav-link:hover, .main-nav .nav-link.active { background: var(--ocean-dark); border-bottom-color: var(--lime); }
-    .nav-social a { display: inline-flex; align-items: center; justify-content: center; width: 52px; height: 68px; background: var(--navy); color: #fff; border-left: 1px solid rgba(255,255,255,.08); font-size: 1.1rem; }
-    .nav-social a:hover { background: var(--navy-deep); color: var(--lime); }
     .navbar-toggler { border-color: rgba(255,255,255,.6); }
     .navbar-toggler-icon { filter: invert(1); }
 
     .page-title { background: #f5f7f7; padding: 50px 0; }
     .page-title h1 { font-weight: 300; font-size: clamp(2rem, 4vw, 3rem); color: var(--navy); letter-spacing: .03em; }
     .breadcrumb a { color: var(--muted); }
+    .updated { font-size: .82rem; color: var(--muted); letter-spacing: .08em; text-transform: uppercase; }
 
     .section { padding: 70px 0; }
     .bg-sand { background: var(--sand); }
+    section[id] { scroll-margin-top: 80px; }
     .eyebrow { text-transform: uppercase; letter-spacing: .2em; font-size: .78rem; color: var(--ocean); font-weight: 600; }
     .section-title { font-weight: 300; font-size: clamp(1.8rem, 3.2vw, 2.5rem); color: var(--navy); }
 
-    .jump-links a { display: inline-block; border: 1px solid var(--line); padding: .5rem 1rem; margin: 0 .35rem .5rem 0; color: var(--navy); font-size: .88rem; letter-spacing: .06em; text-transform: uppercase; background: #fff; }
+    .jump-links a { display: inline-block; border: 1px solid var(--line); padding: .5rem 1rem; margin: 0 .35rem .5rem 0; color: var(--navy); font-size: .88rem; letter-spacing: .06em; text-transform: uppercase; background: #fff; text-decoration: none !important; }
     .jump-links a:hover { background: var(--ocean); color: #fff; border-color: var(--ocean); }
 
-    /* ONE wide banner photo per section — swap in your image at the path shown; gradient shows until then */
-    .section-banner { height: 320px; background-size: cover; background-position: center; position: relative; margin-bottom: 2.5rem; }
+    /* ONE wide banner photo per section; gradient shows until the image exists */
+    .section-banner { height: 300px; background-size: cover; background-position: center; position: relative; margin-bottom: 2.5rem; }
     .section-banner::after { content: ""; position: absolute; inset: 0; background: linear-gradient(180deg, rgba(0,0,0,0) 40%, rgba(23,59,92,.75)); }
     .section-banner .banner-text { position: absolute; left: 0; bottom: 0; z-index: 2; padding: 1.5rem 2rem; color: #fff; }
     .section-banner .banner-text i { color: var(--lime); font-size: 1.6rem; }
     .section-banner .banner-text h2 { font-weight: 300; font-size: clamp(1.8rem, 3.5vw, 2.6rem); margin: .25rem 0 0; }
+    .banner-water   { background-image: url('images/dining-waterfront.png'), linear-gradient(135deg, #6fd0e6, #1f4e79); }
     .banner-seafood { background-image: url('images/dining-seafood.png'), linear-gradient(135deg, #f7b267, #f25f5c); }
     .banner-casual  { background-image: url('images/dining-casual.png'),  linear-gradient(135deg, #8cc63f, #3a9ad9); }
     .banner-brunch  { background-image: url('images/dining-brunch.png'),  linear-gradient(135deg, #e9d8a6, #f7b267); }
     .banner-bars    { background-image: url('images/dining-bars.png'),    linear-gradient(135deg, #3a9ad9, #173b5c); }
     .banner-sweets  { background-image: url('images/dining-sweets.png'),  linear-gradient(135deg, #f7a1c4, #3a9ad9); }
 
-    /* Text-only suggestion cards (no individual photos) */
-    .pick { border: 1px solid var(--line); border-top: 4px solid var(--ocean); background: #fff; padding: 1.5rem; height: 100%; }
-    .bg-sand .pick { border-color: #e8e0cf; border-top-color: var(--ocean); }
-    .pick h3 { font-size: 1.15rem; font-weight: 600; color: var(--navy); margin-bottom: .4rem; }
-    .pick .tag { font-size: .72rem; letter-spacing: .14em; text-transform: uppercase; color: var(--lime-dark); font-weight: 700; }
-    .pick p { margin: .5rem 0 0; font-size: .95rem; }
+    .guide-copy { font-size: 1.04rem; line-height: 1.85; }
+    .guide-copy p { margin-bottom: 1.2rem; }
+    .guide-copy a { text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 3px; }
 
     .tips-box { background: var(--navy); color: #dbeef9; padding: 2rem; }
     .tips-box h2 { color: #fff; font-weight: 300; }
     .tips-box i { color: var(--lime); margin-right: .6rem; }
+    .tips-box a { color: #fff; text-decoration: underline; }
 
     .btn-ocean { background: var(--ocean); color: #fff; border-radius: 0; text-transform: uppercase; letter-spacing: .14em; font-size: .85rem; padding: .9rem 1.8rem; border: 0; }
     .btn-ocean:hover { background: var(--navy); color: #fff; }
@@ -101,18 +102,36 @@
     "@graph": [
       {
         "@type": "CollectionPage",
-        "@id": "https://www.follybeachnow.com/dining.html#webpage",
-        "url": "https://www.follybeachnow.com/dining.html",
-        "name": "Folly Beach Dining",
-        "description": "Where to eat and drink on Folly Beach, South Carolina: seafood, casual eats, brunch, bars and dessert.",
-        "isPartOf": { "@id": "https://www.follybeachnow.com/#website" },
-        "about": { "@type": "Place", "name": "Folly Beach, South Carolina" }
+        "@id": "https://follybeachnow.com/dining.html#webpage",
+        "url": "https://follybeachnow.com/dining.html",
+        "name": "Folly Beach Restaurants",
+        "description": "Where to eat and drink on Folly Beach, South Carolina: oceanfront dining, seafood, tacos, brunch, bars and ice cream.",
+        "isPartOf": { "@id": "https://follybeachnow.com/#website" },
+        "about": { "@id": "https://follybeachnow.com/#folly-beach" },
+        "mainEntity": { "@id": "https://follybeachnow.com/dining.html#restaurants" }
       },
       {
         "@type": "BreadcrumbList",
         "itemListElement": [
-          { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.follybeachnow.com/" },
-          { "@type": "ListItem", "position": 2, "name": "Dining", "item": "https://www.follybeachnow.com/dining.html" }
+          { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://follybeachnow.com/" },
+          { "@type": "ListItem", "position": 2, "name": "Dining", "item": "https://follybeachnow.com/dining.html" }
+        ]
+      },
+      {
+        "@type": "ItemList",
+        "@id": "https://follybeachnow.com/dining.html#restaurants",
+        "name": "Restaurants on Folly Beach",
+        "itemListElement": [
+          { "@type": "ListItem", "position": 1, "item": { "@type": "Restaurant", "name": "Pinky's on the Beach", "address": { "@type": "PostalAddress", "streetAddress": "1 Center St", "addressLocality": "Folly Beach", "addressRegion": "SC", "postalCode": "29439" } } },
+          { "@type": "ListItem", "position": 2, "item": { "@type": "Restaurant", "name": "Koko's on the Pier", "address": { "@type": "PostalAddress", "streetAddress": "101 E Arctic Ave", "addressLocality": "Folly Beach", "addressRegion": "SC", "postalCode": "29439" } } },
+          { "@type": "ListItem", "position": 3, "item": { "@type": "Restaurant", "name": "Rita's Seaside Grille", "url": "https://www.ritasseasidegrille.com/", "address": { "@type": "PostalAddress", "streetAddress": "2 Center St", "addressLocality": "Folly Beach", "addressRegion": "SC", "postalCode": "29439" } } },
+          { "@type": "ListItem", "position": 4, "item": { "@type": "Restaurant", "name": "Folly Beach Crab Shack", "url": "https://crabshacks.com/folly-beach.php", "address": { "@type": "PostalAddress", "streetAddress": "26 Center St", "addressLocality": "Folly Beach", "addressRegion": "SC", "postalCode": "29439" } } },
+          { "@type": "ListItem", "position": 5, "item": { "@type": "Restaurant", "name": "Loggerhead's Beach Grill", "url": "https://www.loggerheadsbg.com/", "address": { "@type": "PostalAddress", "streetAddress": "123 W Ashley Ave", "addressLocality": "Folly Beach", "addressRegion": "SC", "postalCode": "29439" } } },
+          { "@type": "ListItem", "position": 6, "item": { "@type": "Restaurant", "name": "The Washout", "url": "https://follywashout.com/", "address": { "@type": "PostalAddress", "streetAddress": "41 Center St", "addressLocality": "Folly Beach", "addressRegion": "SC", "postalCode": "29439" } } },
+          { "@type": "ListItem", "position": 7, "item": { "@type": "Restaurant", "name": "Taco Boy Folly Beach", "url": "https://www.tacoboy.net/", "address": { "@type": "PostalAddress", "streetAddress": "106 E Ashley Ave", "addressLocality": "Folly Beach", "addressRegion": "SC", "postalCode": "29439" } } },
+          { "@type": "ListItem", "position": 8, "item": { "@type": "Restaurant", "name": "Chico Feo", "url": "https://chicofeos.com/", "address": { "@type": "PostalAddress", "streetAddress": "122 E Ashley Ave", "addressLocality": "Folly Beach", "addressRegion": "SC", "postalCode": "29439" } } },
+          { "@type": "ListItem", "position": 9, "item": { "@type": "Restaurant", "name": "Lost Dog Cafe", "url": "https://lostdogfollybeach.com/", "address": { "@type": "PostalAddress", "streetAddress": "106 W Huron Ave", "addressLocality": "Folly Beach", "addressRegion": "SC", "postalCode": "29439" } } },
+          { "@type": "ListItem", "position": 10, "item": { "@type": "Restaurant", "name": "Lowlife Bar", "url": "https://lowlifebar.com/", "address": { "@type": "PostalAddress", "streetAddress": "106 E Hudson Ave", "addressLocality": "Folly Beach", "addressRegion": "SC", "postalCode": "29439" } } }
         ]
       }
     ]
@@ -124,8 +143,8 @@
 
   <header class="py-4">
     <div class="container d-md-flex align-items-center gap-4">
-      <a href="index.html" class="brand-logo d-inline-block" aria-label="Folly Beach Now home">Folly Beach <span>Now</span></a>
-      <p class="brand-tagline mb-0 mt-2 mt-md-0">Everything you need to stay current on Folly Beach</p>
+      <a href="/" class="brand-logo d-inline-block" aria-label="Folly Beach Now home">Folly Beach <span>Now</span></a>
+      <p class="brand-tagline mb-0 mt-2 mt-md-0">Your guide to Folly Beach, South Carolina</p>
     </div>
   </header>
 
@@ -136,20 +155,15 @@
       </button>
       <div class="collapse navbar-collapse" id="mainNav">
         <ul class="navbar-nav me-auto">
-          <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="/">Home</a></li>
           <li class="nav-item"><a class="nav-link" href="events.html">Events</a></li>
           <li class="nav-item"><a class="nav-link active" aria-current="page" href="dining.html">Dining</a></li>
+          <li class="nav-item"><a class="nav-link" href="/#things-to-do">Things To Do</a></li>
+          <li class="nav-item"><a class="nav-link" href="blog/folly-beach-bachelorette-party.html">Bachelorette</a></li>
           <li class="nav-item"><a class="nav-link" href="blog/folly-beach-girls-weekend.html">Girls Weekend</a></li>
-          <li class="nav-item"><a class="nav-link" href="blog/folly-beach-bachelorette-party.html">Bachelorettes</a></li>
           <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
           <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
         </ul>
-        <div class="nav-social d-none d-lg-flex">
-          <a href="#" aria-label="Facebook"><i class="bi bi-facebook"></i></a>
-          <a href="#" aria-label="Instagram"><i class="bi bi-instagram"></i></a>
-          <a href="#" aria-label="X"><i class="bi bi-twitter-x"></i></a>
-          <a href="#" aria-label="YouTube"><i class="bi bi-youtube"></i></a>
-        </div>
       </div>
     </div>
   </nav>
@@ -157,228 +171,162 @@
   <main>
     <section class="page-title">
       <div class="container text-center">
-        <h1 class="mb-2">Folly Beach Dining</h1>
+        <h1 class="mb-2">Folly Beach Restaurants</h1>
         <nav aria-label="breadcrumb">
-          <ol class="breadcrumb justify-content-center mb-0">
-            <li class="breadcrumb-item"><a href="index.html">Home</a></li>
+          <ol class="breadcrumb justify-content-center mb-2">
+            <li class="breadcrumb-item"><a href="/">Home</a></li>
             <li class="breadcrumb-item active" aria-current="page">Dining</li>
           </ol>
         </nav>
+        <p class="updated mb-0">Updated December 2026</p>
       </div>
     </section>
 
     <!-- Intro -->
     <section class="section pb-4">
       <div class="container">
-        <div class="row justify-content-center text-center">
-          <div class="col-lg-8">
-            <p class="eyebrow">Eat &amp; Drink on the Island</p>
-            <h2 class="section-title mb-3">Where to Eat on Folly Beach</h2>
-            <p><a href="index.html">Folly Beach</a> dining is all about fresh Lowcountry seafood, flip-flop friendly patios and a good drink with an ocean breeze. Whether you want a sit-down dinner, a quick taco between beach sessions or a slow brunch, here's what the island does best.</p>
-            <div class="jump-links mt-4">
+        <div class="row justify-content-center">
+          <div class="col-lg-8 guide-copy">
+            <p class="eyebrow text-center">Eat &amp; Drink on the Island</p>
+            <h2 class="section-title mb-3 text-center">Where to Eat on Folly Beach</h2>
+            <p>Almost everything worth eating on the island is within a ten-minute walk of the pier. Center Street holds the oceanfront patios, the crab shack and the late-night bars. A block or two off it, East Ashley, West Ashley and Hudson Avenue hide the local favorites: tacos under the palms, an all-day breakfast cafe and a bar known for its brunch. Two of the best seafood meals are just off the island on the drive in. Hours shift with the seasons, so check a restaurant's own site before you go.</p>
+            <div class="jump-links mt-4 text-center">
+              <a href="#waterfront">On the Water</a>
               <a href="#seafood">Seafood</a>
-              <a href="#casual">Casual Eats</a>
-              <a href="#brunch">Brunch &amp; Coffee</a>
-              <a href="#bars">Bars &amp; Drinks</a>
-              <a href="#sweets">Sweet Treats</a>
+              <a href="#casual">Tacos &amp; Casual</a>
+              <a href="#brunch">Breakfast &amp; Brunch</a>
+              <a href="#bars">Bars &amp; Happy Hour</a>
+              <a href="#sweets">Ice Cream</a>
             </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- WATERFRONT -->
+    <section class="section pt-4" id="waterfront">
+      <div class="container">
+        <div class="section-banner banner-water" role="img" aria-label="Oceanfront dining by the Folly Beach Pier">
+          <div class="banner-text">
+            <i class="bi bi-sunset"></i>
+            <h2>Restaurants on the Water</h2>
+          </div>
+        </div>
+        <div class="row justify-content-center">
+          <div class="col-lg-9 guide-copy">
+            <p>For a table that's actually on the sand, head to Pinky's on the Beach at 1 Center Street, the oceanfront bar and kitchen at <a href="https://www.tidesfollybeach.com/" target="_blank" rel="noopener">Tides Folly Beach</a>. It serves coastal bites and frozen cocktails, with a happy hour Monday through Thursday from 4 to 6 p.m. Right next door at the base of the pier, Koko's on the Pier opened in March 2026 in the space that was Pier 101 for years. The same Tides team kept the fried shrimp and she-crab soup, then added a tropical "Follynesian" menu with surf platters, rice bowls and a frozen tiki drink list.</p>
+            <p>Across the street, <a href="https://www.ritasseasidegrille.com/" target="_blank" rel="noopener">Rita's Seaside Grille</a> at 2 Center Street has the patio closest to the action, with live music most days and a menu that runs from breakfast to dinner. For marsh views instead of ocean, LoLo's (Locklear's on Little Oak) sits on the water at 2293 Folly Road, about a mile before the bridge onto the island. The menu changes with whatever the boats bring in, so read the board when you arrive. A little farther back toward James Island, <a href="https://www.bowensislandrestaurant.com/" target="_blank" rel="noopener">Bowens Island Restaurant</a> has been roasting oysters over the marsh since 1946, with steamed oysters from September through mid-May.</p>
           </div>
         </div>
       </div>
     </section>
 
     <!-- SEAFOOD -->
-    <section class="section pt-4" id="seafood">
+    <section class="section bg-sand" id="seafood">
       <div class="container">
-        <div class="section-banner banner-seafood" role="img" aria-label="Fresh seafood on Folly Beach">
+        <div class="section-banner banner-seafood" role="img" aria-label="Steamed seafood bucket on Folly Beach">
           <div class="banner-text">
             <i class="bi bi-water"></i>
             <h2>Seafood on Folly Beach</h2>
           </div>
         </div>
-        <div class="row g-4">
-          <div class="col-md-6 col-lg-4">
-            <div class="pick">
-              <span class="tag">Lowcountry Classic</span>
-              <h3>Local Shrimp &amp; Grits</h3>
-              <p>The dish to order at least once. Look for local shrimp over creamy stone-ground grits.</p>
-            </div>
-          </div>
-          <div class="col-md-6 col-lg-4">
-            <div class="pick">
-              <span class="tag">Hands-On</span>
-              <h3>Steamed Crab &amp; Shrimp</h3>
-              <p>Casual crab shacks serve buckets of steamed seafood best eaten on an outdoor deck.</p>
-            </div>
-          </div>
-          <div class="col-md-6 col-lg-4">
-            <div class="pick">
-              <span class="tag">Waterfront</span>
-              <h3>Oceanfront Dinner</h3>
-              <p>Book a table with a view for sunset and fresh catch of the day.</p>
-            </div>
+        <div class="row justify-content-center">
+          <div class="col-lg-9 guide-copy">
+            <p>The <a href="https://crabshacks.com/folly-beach.php" target="_blank" rel="noopener">Folly Beach Crab Shack</a> at 26 Center Street is the hands-on choice: steamed crab and shrimp buckets, a raw bar, and tables where nobody minds the mess. On the west side of the island, <a href="https://www.loggerheadsbg.com/" target="_blank" rel="noopener">Loggerhead's Beach Grill</a> at 123 West Ashley Avenue pairs crab legs, crab cakes and fried shrimp with one of the biggest decks on Folly. It also has an open-air bar and live music on most warm nights.</p>
+            <p>Back on Center Street, <a href="https://follywashout.com/" target="_blank" rel="noopener">The Washout</a> at No. 41 serves seafood baskets, burgers and tacos, with a weekday happy hour from 4 to 6 p.m. It shares its name with <a href="blog/the-washout-folly-beach.html">the famous surf break</a> on East Ashley but sits a few blocks from it. Catch 23 at 10 Center Street is the dressier option, with sushi and the day's fresh catch. And for Lowcountry classics like shrimp and grits or a flounder plate with a view, the waterfront spots above are hard to beat.</p>
           </div>
         </div>
       </div>
     </section>
 
     <!-- CASUAL -->
-    <section class="section bg-sand" id="casual">
+    <section class="section" id="casual">
       <div class="container">
-        <div class="section-banner banner-casual" role="img" aria-label="Casual beach food on Folly Beach">
+        <div class="section-banner banner-casual" role="img" aria-label="Tacos and casual food on Folly Beach">
           <div class="banner-text">
             <i class="bi bi-sun"></i>
-            <h2>Casual Beach Eats</h2>
+            <h2>Tacos, Pizza and Casual Eats</h2>
           </div>
         </div>
-        <div class="row g-4">
-          <div class="col-md-6 col-lg-4">
-            <div class="pick">
-              <span class="tag">Beach Staple</span>
-              <h3>Fish &amp; Shrimp Tacos</h3>
-              <p>A Folly favorite &mdash; quick, fresh and easy to grab between beach sessions.</p>
-            </div>
-          </div>
-          <div class="col-md-6 col-lg-4">
-            <div class="pick">
-              <span class="tag">Crowd Pleaser</span>
-              <h3>Burgers &amp; Baskets</h3>
-              <p>Laid-back grills serving burgers, wings and fried baskets on shaded patios.</p>
-            </div>
-          </div>
-          <div class="col-md-6 col-lg-4">
-            <div class="pick">
-              <span class="tag">Beach Day</span>
-              <h3>Pizza &amp; To-Go</h3>
-              <p>Grab pizza, subs or sandwiches to take back to the rental or the sand.</p>
-            </div>
+        <div class="row justify-content-center">
+          <div class="col-lg-9 guide-copy">
+            <p><a href="https://www.tacoboy.net/" target="_blank" rel="noopener">Taco Boy</a> at 106 East Ashley Avenue is the go-to for tacos and margaritas, with happy hour deals from 4 to 6 p.m. and a dog-friendly patio. A few doors down at No. 122, <a href="https://chicofeos.com/" target="_blank" rel="noopener">Chico Feo</a> serves creative tacos, Cuban-style plates and ramen bowls in a palm-shaded yard that feels more like a friend's backyard than a restaurant.</p>
+            <p>Woody's Pizza at 39 Center Street makes hand-tossed pies in a retro surf-shop room, and Alfredo's on Folly at 106 West Hudson Avenue does scratch-made pasta and panini. Jack of Cups Saloon at 34 Center Street is the island's curry spot, with a full vegetarian menu. The Drop In Bar &amp; Deli at 32B Center Street handles sandwiches and tacos until 2 a.m. Upstairs at 11 Center Street, Coconut Joe's adds a rooftop bar and an arcade for the kids. When everything else is closed, Bert's Market at 202 East Ashley Avenue never is, and its deli is a Folly late-night tradition.</p>
           </div>
         </div>
       </div>
     </section>
 
     <!-- BRUNCH -->
-    <section class="section" id="brunch">
+    <section class="section bg-sand" id="brunch">
       <div class="container">
-        <div class="section-banner banner-brunch" role="img" aria-label="Brunch and coffee on Folly Beach">
+        <div class="section-banner banner-brunch" role="img" aria-label="Breakfast and coffee on Folly Beach">
           <div class="banner-text">
             <i class="bi bi-cup-hot"></i>
-            <h2>Brunch &amp; Coffee</h2>
+            <h2>Breakfast, Brunch and Coffee</h2>
           </div>
         </div>
-        <div class="row g-4">
-          <div class="col-md-6 col-lg-4">
-            <div class="pick">
-              <span class="tag">Morning Ritual</span>
-              <h3>Beach Breakfast</h3>
-              <p>Biscuits, omelets and breakfast plates to fuel a morning surf or walk on the beach.</p>
-            </div>
-          </div>
-          <div class="col-md-6 col-lg-4">
-            <div class="pick">
-              <span class="tag">Weekend</span>
-              <h3>Brunch &amp; Mimosas</h3>
-              <p>Slow weekend brunches with Bloody Marys, mimosas and Southern favorites.</p>
-            </div>
-          </div>
-          <div class="col-md-6 col-lg-4">
-            <div class="pick">
-              <span class="tag">Grab &amp; Go</span>
-              <h3>Coffee &amp; Smoothies</h3>
-              <p>Iced coffee, smoothies and acai bowls for a quick start before hitting the sand.</p>
-            </div>
+        <div class="row justify-content-center">
+          <div class="col-lg-9 guide-copy">
+            <p><a href="https://lostdogfollybeach.com/" target="_blank" rel="noopener">Lost Dog Cafe</a> at 106 West Huron Avenue is the island's classic breakfast line. It opens at 6:30 a.m. every day, serves breakfast all day, and welcomes dogs on the patio under hundreds of pup photos. Get the breakfast burrito, the biscuits and gravy, or the shrimp and grits. Rita's starts breakfast at 7:30 a.m. on weekdays and switches to brunch on weekends. <a href="https://lowlifebar.com/" target="_blank" rel="noopener">Lowlife Bar</a> at 106 East Hudson Avenue serves brunch every day from 10 a.m. to 3 p.m., and its Bloody Mary comes with a house-made pickle.</p>
+            <p>For coffee, Center Street Coffee at 103 East Cooper Avenue opens at 6:30 a.m. with espresso and fresh pastries (it's closed Saturdays). Dead Low Cafe at 113 East Ashley Avenue pours Springbok coffee and matcha Thursday through Sunday, with vegan and gluten-free baked goods. For a lighter start before the beach, Playa Baya at 18 Center Street makes açaí bowls and real-fruit smoothies from 8 a.m. Surfers grabbing food on the way to the water stop at Bert's, where the deli makes breakfast burritos until 11 a.m.</p>
           </div>
         </div>
       </div>
     </section>
 
     <!-- BARS -->
-    <section class="section bg-sand" id="bars">
+    <section class="section" id="bars">
       <div class="container">
-        <div class="section-banner banner-bars" role="img" aria-label="Bars and drinks on Folly Beach">
+        <div class="section-banner banner-bars" role="img" aria-label="Bar on Center Street, Folly Beach">
           <div class="banner-text">
             <i class="bi bi-cup-straw"></i>
-            <h2>Bars &amp; Drinks</h2>
+            <h2>Bars and Happy Hour</h2>
           </div>
         </div>
-        <div class="row g-4">
-          <div class="col-md-6 col-lg-4">
-            <div class="pick">
-              <span class="tag">Views</span>
-              <h3>Rooftop Drinks</h3>
-              <p>Catch the sunset with a cocktail and a view over the island and the ocean.</p>
-            </div>
-          </div>
-          <div class="col-md-6 col-lg-4">
-            <div class="pick">
-              <span class="tag">Nightlife</span>
-              <h3>Live Music Bars</h3>
-              <p>Center Street bars with local bands, DJs and a lively crowd on weekends.</p>
-            </div>
-          </div>
-          <div class="col-md-6 col-lg-4">
-            <div class="pick">
-              <span class="tag">Low-Key</span>
-              <h3>Dive Bars &amp; Patios</h3>
-              <p>Salty, laid-back spots for a cold beer after a day at the beach.</p>
-            </div>
+        <div class="row justify-content-center">
+          <div class="col-lg-9 guide-copy">
+            <p>Center Street does happy hour well. Pinky's runs drink specials Monday through Thursday from 4 to 6 p.m., and Taco Boy and The Washout both run 4 to 6 p.m. deals. Revelry Brewing pours its own beers at 13B Center Street alongside wings, tacos and burgers. The Bounty Bar at No. 15 serves Southern comfort food in a nautical room that stays open until 2 a.m. For a late night with karaoke, Planet Follywood at 32A Center Street keeps the same hours.</p>
+            <p>The Sand Dollar Social Club at 7 Center Street is the island's legendary dive: bring cash and a dollar for the membership. Lowlife is the cocktail bar, with fresh-squeezed juices and a rotating list of retro drinks. Chico Feo and Loggerhead's are where the bands play. See the full rundown of <a href="events.html#weekly">live music on Folly Beach</a> for which nights each spot has music.</p>
           </div>
         </div>
       </div>
     </section>
 
     <!-- SWEETS -->
-    <section class="section" id="sweets">
+    <section class="section bg-sand" id="sweets">
       <div class="container">
-        <div class="section-banner banner-sweets" role="img" aria-label="Ice cream and desserts on Folly Beach">
+        <div class="section-banner banner-sweets" role="img" aria-label="Ice cream on Folly Beach">
           <div class="banner-text">
             <i class="bi bi-heart"></i>
-            <h2>Sweet Treats</h2>
+            <h2>Ice Cream and Sweet Treats</h2>
           </div>
         </div>
-        <div class="row g-4">
-          <div class="col-md-6 col-lg-4">
-            <div class="pick">
-              <span class="tag">Summer Must</span>
-              <h3>Ice Cream &amp; Shaved Ice</h3>
-              <p>Cool off with a cone or snowball after a long, hot beach day.</p>
-            </div>
-          </div>
-          <div class="col-md-6 col-lg-4">
-            <div class="pick">
-              <span class="tag">Bakery</span>
-              <h3>Baked Goods</h3>
-              <p>Donuts, pastries and cookies for a morning treat or an afternoon snack.</p>
-            </div>
-          </div>
-          <div class="col-md-6 col-lg-4">
-            <div class="pick">
-              <span class="tag">After Dinner</span>
-              <h3>Dessert Stops</h3>
-              <p>End the night with something sweet as you stroll Center Street.</p>
-            </div>
+        <div class="row justify-content-center">
+          <div class="col-lg-9 guide-copy">
+            <p>3 Gulls Creamery opened at 105 East Huron Avenue in July 2026. It scoops more than 40 flavors and serves soft serve, loaded shakes and, oddly enough, creative hot dogs from noon to 10 p.m. daily. If you're already walking the pier, the gift shop near the entrance sells ice cream cones you can eat with the ocean under your feet. Bert's Market keeps a freezer of Southern-made frozen treats for the walk back to the rental.</p>
           </div>
         </div>
       </div>
     </section>
 
     <!-- Tips -->
-    <section class="section bg-sand">
+    <section class="section">
       <div class="container">
         <div class="row g-4 align-items-center">
           <div class="col-lg-7">
             <div class="tips-box">
               <h2 class="mb-3">Folly Dining Tips</h2>
-              <p class="mb-2"><i class="bi bi-clock"></i>Summer weekends get busy &mdash; eat early or late to skip the wait.</p>
-              <p class="mb-2"><i class="bi bi-telephone"></i>Call ahead for larger groups; many spots don't take reservations.</p>
-              <p class="mb-2"><i class="bi bi-sunset"></i>Plan dinner around sunset if you want a view.</p>
-              <p class="mb-0"><i class="bi bi-info-circle"></i>Hours change seasonally, so check before you head out.</p>
+              <p class="mb-2"><i class="bi bi-clock"></i>Summer weekends get busy, so eat before noon or after 2 p.m. to skip the lines at Lost Dog and Rita's.</p>
+              <p class="mb-2"><i class="bi bi-heart-pulse"></i>Folly is a dog town. Lost Dog, Rita's (which has a puppy menu), Taco Boy, Lowlife, Coconut Joe's, the Drop In and LoLo's all welcome dogs on their patios.</p>
+              <p class="mb-2"><i class="bi bi-cash-coin"></i>Bring cash for the Sand Dollar Social Club, which doesn't take cards.</p>
+              <p class="mb-0"><i class="bi bi-car-front"></i>Walk to dinner if you can. Center Street parking is tight at night, and the <a href="/#beach-rules">parking rules</a> are enforced.</p>
             </div>
           </div>
           <div class="col-lg-5 text-center text-lg-start">
             <p class="eyebrow">Own a Restaurant?</p>
             <h2 class="section-title mb-3">Get Listed</h2>
-            <p>Run a restaurant, bar, café or food truck on Folly Beach? Send us your details to be considered for this guide.</p>
+            <p>Run a restaurant, bar, café or food truck on the island? Send us your details and any changes to hours or menus, and we'll keep this guide current.</p>
             <a href="contact.html" class="btn btn-ocean">Contact Us</a>
           </div>
         </div>
@@ -389,11 +337,12 @@
   <div class="footer-stripe" aria-hidden="true"><span></span><span></span><span></span><span></span></div>
   <footer class="site-footer py-4">
     <div class="container d-md-flex justify-content-between align-items-center">
-      <span>&copy; <span id="year"></span> Folly Beach Now. All rights reserved.</span>
+      <span>&copy; <span id="year"></span> Folly Beach Now. Independent guide to Folly Beach, SC.</span>
       <span>
-        <a href="index.html" class="me-3">Home</a>
+        <a href="/" class="me-3">Home</a>
         <a href="events.html" class="me-3">Events</a>
         <a href="dining.html" class="me-3">Dining</a>
+        <a href="/#beach-rules" class="me-3">Beach Rules</a>
         <a href="about.html" class="me-3">About</a>
         <a href="contact.html">Contact</a>
       </span>
